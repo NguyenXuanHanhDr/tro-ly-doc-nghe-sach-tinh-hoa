@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9A3B1B"/>
+      <stop offset="55%" stop-color="#7C2D12"/>
+      <stop offset="100%" stop-color="#4A1A0B"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="url(#gold)" stroke-width="6" stroke-opacity="0.45"/>
+  <!-- Open book pages -->
+  <path d="M112 168 C156 148, 212 152, 256 178 C300 152, 356 148, 400 168 L400 342 C356 324, 300 328, 256 352 C212 328, 156 324, 112 342 Z" fill="#FFFBF2" stroke="url(#gold)" stroke-width="10" stroke-linejoin="round"/>
+  <line x1="256" y1="178" x2="256" y2="352" stroke="#D97706" stroke-width="7"/>
+  <!-- Text lines left page -->
+  <line x1="146" y1="212" x2="226" y2="220" stroke="#9A3B1B" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
+  <line x1="146" y1="248" x2="226" y2="256" stroke="#9A3B1B" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+  <line x1="146" y1="284" x2="212" y2="290" stroke="#9A3B1B" stroke-width="8" stroke-linecap="round" opacity="0.45"/>
+  <!-- Audio wave right page -->
+  <line x1="292" y1="234" x2="292" y2="274" stroke="#B45309" stroke-width="10" stroke-linecap="round"/>
+  <line x1="318" y1="212" x2="318" y2="294" stroke="#D97706" stroke-width="10" stroke-linecap="round"/>
+  <line x1="344" y1="226" x2="344" y2="280" stroke="#B45309" stroke-width="10" stroke-linecap="round"/>
+  <line x1="370" y1="242" x2="370" y2="264" stroke="#D97706" stroke-width="10" stroke-linecap="round"/>
+  <!-- Top golden star -->
+  <circle cx="256" cy="108" r="22" fill="url(#gold)"/>
+  <circle cx="256" cy="108" r="10" fill="#FFFBF2"/>
+  <!-- Bottom initials -->
+  <text x="256" y="424" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="44" fill="#FDE68A" letter-spacing="4">DR. XH</text>
+</svg>

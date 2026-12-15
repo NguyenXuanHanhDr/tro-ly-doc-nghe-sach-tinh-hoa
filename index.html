@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="sepia" data-font="md">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Trợ Lý Dịch &amp; Nghe Sách Tinh Hoa — Dr Xuân Hạnh</title>
+  <meta name="description" content="Trợ lý đọc, dịch song ngữ, chắt lọc 5 tầng và nghe sách tinh hoa không cần khóa API dành cho cộng đồng yêu sách Thân – Tâm – Trí — Dr Xuân Hạnh.">
+  <meta name="theme-color" content="#8C3B1A">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Sách Tinh Hoa">
+  <meta property="og:title" content="Trợ Lý Dịch &amp; Nghe Sách Tinh Hoa — Dr Xuân Hạnh">
+  <meta property="og:description" content="Chạm là nghe — Đọc, dịch song ngữ và chắt lọc 5 tầng tinh hoa sách hay hoàn toàn miễn phí, không cần tài khoản hay khóa API.">
+  <meta property="og:type" content="website">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Sticky Top Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <div class="brand-emblem" aria-hidden="true">
+          <img src="./assets/icon.svg" alt="" width="44" height="44">
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">Trợ Lý Dịch &amp; Nghe Sách&nbsp;Tinh&nbsp;Hoa</h1>
+          <p class="brand-subtitle">
+            <span class="signature-pill">Dr Xuân Hạnh</span>
+            <span class="dot-sep" aria-hidden="true">•</span>
+            <span>Thân – Tâm – Trí &amp; Y học thường thức</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="header-actions" role="toolbar" aria-label="Tùy chỉnh hiển thị và tiện ích">
+        <!-- Font size selector -->
+        <div class="control-group" role="group" aria-label="Chỉnh cỡ chữ">
+          <button type="button" class="chip-btn font-btn" data-font-size="sm" title="Chữ nhỏ">Nhỏ</button>
+          <button type="button" class="chip-btn font-btn active" data-font-size="md" title="Chữ vừa">Vừa</button>
+          <button type="button" class="chip-btn font-btn" data-font-size="lg" title="Chữ lớn">Lớn</button>
+          <button type="button" class="chip-btn font-btn" data-font-size="xl" title="Chữ rất lớn">Rất lớn</button>
+        </div>
+
+        <!-- Reading theme selector -->
+        <div class="control-group" role="group" aria-label="Chọn nền đọc">
+          <button type="button" class="chip-btn theme-btn" data-theme-set="light" title="Nền sáng trang nhã">☀️ Sáng</button>
+          <button type="button" class="chip-btn theme-btn active" data-theme-set="sepia" title="Nền vàng giấy sách dịu mắt">📜 Giấy sách</button>
+          <button type="button" class="chip-btn theme-btn" data-theme-set="dark" title="Nền tối ban đêm">🌙 Ban đêm</button>
+        </div>
+
+        <button type="button" id="openNotebookBtn" class="action-pill" title="Mở Sổ Tay Tâm Đắc">
+          💛 Sổ tay <span id="notebookCountBadge" class="count-badge">0</span>
+        </button>
+
+        <button type="button" id="shareAppBtn" class="action-pill action-primary" title="Chia sẻ đường link ứng dụng cho bạn bè">
+          📤 Chia sẻ bạn bè
+        </button>
+
+        <button type="button" id="installPwaBtn" class="action-pill action-install hidden" title="Cài biểu tượng ra màn hình chính">
+          📲 Cài ứng dụng
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-layout" id="mainContent">
+    <!-- Hero / Quick Welcome Banner -->
+    <section class="welcome-strip" aria-label="Giới thiệu nhanh">
+      <div class="welcome-copy">
+        <p class="welcome-kicker">✨ Chạm là nghe — Hoàn toàn miễn phí • Tự động lưu Offline</p>
+        <h2 class="welcome-heading">Đọc sâu, dịch mượt &amp; nghe sách tinh hoa mỗi ngày</h2>
+        <p class="welcome-desc">
+          Chọn ngay một cuốn sách trong <strong>Tủ Sách Tinh Hoa cài sẵn</strong> bên dưới, hoặc nhập tên sách, chụp ảnh bìa, dán đường link hay tải tệp PDF/EPUB/Word/TXT để nghe ngay.
+        </p>
+      </div>
+      <div class="welcome-cta-group">
+        <button type="button" id="toggleInputStudioBtn" class="btn-lg btn-brand" aria-expanded="true" aria-controls="inputStudioSection">
+          ➕ Thêm Sách / Dịch &amp; Nghe Mới
+        </button>
+        <button type="button" id="jumpToLibraryBtn" class="btn-lg btn-outline">
+          📚 Xem 12 Sách Tinh Hoa
+        </button>
+      </div>
+    </section>
+
+    <!-- 5-Source Multi-Input Portal (Zero API Key) -->
+    <section id="inputStudioSection" class="card studio-section" aria-labelledby="studioTitle">
+      <div class="section-head">
+        <div>
+          <h2 id="studioTitle" class="section-title">Cổng Nhập Liệu Sách Đa Nguồn</h2>
+          <p class="section-sub">Chọn 1 trong 5 cách thuận tiện nhất — chạy trực tiếp trên trình duyệt, không cần đăng nhập.</p>
+        </div>
+        <button type="button" id="collapseStudioBtn" class="btn-ghost" title="Thu gọn cổng nhập liệu">Thu gọn ▲</button>
+      </div>
+
+      <!-- 5 Big Accessible Tabs -->
+      <div class="source-tabs" role="tablist" aria-label="5 nguồn nhập liệu sách">
+        <button type="button" class="source-tab active" role="tab" aria-selected="true" data-source-tab="search" id="tabBtnSearch">
+          <span class="tab-icon" aria-hidden="true">🔍</span>
+          <span class="tab-label">Tên sách / Tác giả</span>
+        </button>
+        <button type="button" class="source-tab" role="tab" aria-selected="false" data-source-tab="ocr" id="tabBtnOcr">
+          <span class="tab-icon" aria-hidden="true">📷</span>
+          <span class="tab-label">Ảnh bìa / Trang sách</span>
+        </button>
+        <button type="button" class="source-tab" role="tab" aria-selected="false" data-source-tab="url" id="tabBtnUrl">
+          <span class="tab-icon" aria-hidden="true">🔗</span>
+          <span class="tab-label">Dán Link (URL)</span>
+        </button>
+        <button type="button" class="source-tab" role="tab" aria-selected="false" data-source-tab="file" id="tabBtnFile">
+          <span class="tab-icon" aria-hidden="true">📄</span>
+          <span class="tab-label">Tải tệp PDF/EPUB/DOCX</span>
+        </button>
+        <button type="button" class="source-tab" role="tab" aria-selected="false" data-source-tab="text" id="tabBtnText">
+          <span class="tab-icon" aria-hidden="true">✍️</span>
+          <span class="tab-label">Văn bản &amp; Giọng nói</span>
+        </button>
+      </div>
+
+      <!-- Panel 1: Search by Book Title / Author -->
+      <div class="source-panel active" id="panel-search" role="tabpanel" aria-labelledby="tabBtnSearch">
+        <div class="input-row">
+          <label for="bookSearchInput" class="sr-only">Nhập tên sách hoặc tên tác giả</label>
+          <input type="search" id="bookSearchInput" class="big-input" placeholder="Ví dụ: Sapiens, Đắc Nhân Tâm, Nhân Tố Enzyme, Dale Carnegie..." autocomplete="off">
+          <button type="button" id="voiceSearchBtn" class="btn-lg btn-soft" title="Nói tên sách bằng micro">🎙️ Nói</button>
+          <button type="button" id="runBookSearchBtn" class="btn-lg btn-brand">🔍 Tìm sách ngay</button>
+        </div>
+        <div class="quick-suggestions" aria-label="Gợi ý tìm nhanh">
+          <span class="suggest-label">Gợi ý nhanh:</span>
+          <button type="button" class="suggest-pill" data-query="Sapiens Yuval Noah Harari">Sapiens</button>
+          <button type="button" class="suggest-pill" data-query="Atomic Habits James Clear">Atomic Habits</button>
+          <button type="button" class="suggest-pill" data-query="Think and Grow Rich Napoleon Hill">Nghĩ Giàu Làm Giàu</button>
+          <button type="button" class="suggest-pill" data-query="Số Đỏ Vũ Trọng Phụng">Số Đỏ</button>
+          <button type="button" class="suggest-pill" data-query="Tuổi Trẻ Đáng Giá Bao Nhiêu">Tuổi Trẻ Đáng Giá Bao Nhiêu</button>
+        </div>
+        <div id="searchStatus" class="status-box hidden" aria-live="polite"></div>
+        <div id="searchResultsGrid" class="search-results-grid" aria-live="polite"></div>
+      </div>
+
+      <!-- Panel 2: OCR from Book Cover / Page Photo -->
+      <div class="source-panel" id="panel-ocr" role="tabpanel" aria-labelledby="tabBtnOcr">
+        <p class="panel-guide">
+          Chụp trực tiếp bìa sách hoặc một trang sách in bằng điện thoại, hay chọn ảnh có sẵn. Bộ nhận diện chữ <strong>Tiếng Việt &amp; Tiếng Anh</strong> sẽ chạy ngay trên máy bạn.
+        </p>
+        <div class="ocr-controls">
+          <label class="btn-lg btn-brand file-trigger">
+            🖼️ Chọn ảnh từ thư viện
+            <input type="file" id="ocrGalleryInput" accept="image/*" hidden>
+          </label>
+          <label class="btn-lg btn-soft file-trigger">
+            📸 Mở Camera chụp trực tiếp
+            <input type="file" id="ocrCameraInput" accept="image/*" capture="environment" hidden>
+          </label>
+          <select id="ocrLangSelect" class="big-select" aria-label="Ngôn ngữ nhận diện chữ">
+            <option value="vie+eng" selected>Ngôn ngữ: Tiếng Việt + Tiếng Anh</option>
+            <option value="vie">Chỉ Tiếng Việt</option>
+            <option value="eng">Chỉ Tiếng Anh</option>
+          </select>
+        </div>
+
+        <div id="ocrProgressWrap" class="progress-wrap hidden" aria-live="polite">
+          <div class="progress-label-row">
+            <span id="ocrProgressText">Đang chuẩn bị bộ nhận diện chữ...</span>
+            <strong id="ocrProgressPct">0%</strong>
+          </div>
+          <div class="progress-track"><div id="ocrProgressBar" class="progress-fill" style="width: 0%"></div></div>
+        </div>
+
+        <div id="ocrResultBox" class="ocr-result-box hidden">
+          <div class="ocr-preview-col">
+            <img id="ocrPreviewImg" alt="Ảnh trang sách hoặc bìa sách vừa chọn">
+          </div>
+          <div class="ocr-text-col">
+            <label for="ocrExtractedText" class="field-label">Văn bản nhận diện được (bạn có thể sửa lại trước khi xử lý):</label>
+            <textarea id="ocrExtractedText" class="big-textarea" rows="6" placeholder="Chữ nhận diện từ ảnh sẽ hiện ở đây..."></textarea>
+            <div class="btn-row">
+              <button type="button" id="ocrSearchBookBtn" class="btn-lg btn-soft">🔍 Tra cứu sách theo chữ này</button>
+              <button type="button" id="ocrDistillReadBtn" class="btn-lg btn-brand">✨ Chắt lọc &amp; Nghe ngay</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: Paste URL -->
+      <div class="source-panel" id="panel-url" role="tabpanel" aria-labelledby="tabBtnUrl">
+        <p class="panel-guide">
+          Dán đường link trang giới thiệu sách, bài tóm tắt sách, Wikipedia hoặc bài viết hay trên mạng để tự động trích xuất văn bản sạch, dịch (nếu là tiếng nước ngoài) và nghe thành tiếng.
+        </p>
+        <div class="input-row">
+          <label for="urlExtractInput" class="sr-only">Dán đường dẫn bài viết hoặc cuốn sách</label>
+          <input type="url" id="urlExtractInput" class="big-input" placeholder="https://vi.wikipedia.org/wiki/Đắc_nhân_tâm hoặc link bài viết bất kỳ...">
+          <button type="button" id="runUrlExtractBtn" class="btn-lg btn-brand">🔗 Trích xuất &amp; Nghe</button>
+        </div>
+        <div class="quick-suggestions">
+          <span class="suggest-label">Link mẫu thử nhanh:</span>
+          <button type="button" class="suggest-pill url-sample-pill" data-url="https://vi.wikipedia.org/wiki/%C4%90%E1%BA%AFc_nh%C3%A2n_t%C3%A2m">Wikipedia: Đắc Nhân Tâm</button>
+          <button type="button" class="suggest-pill url-sample-pill" data-url="https://en.wikipedia.org/wiki/Ikigai">Wikipedia (Anh): Ikigai</button>
+          <button type="button" class="suggest-pill url-sample-pill" data-url="https://vi.wikipedia.org/wiki/Thi%E1%BB%81n_ch%C3%A1nh_ni%E1%BB%87m">Wikipedia: Thiền chánh niệm</button>
+        </div>
+        <div id="urlStatus" class="status-box hidden" aria-live="polite"></div>
+      </div>
+
+      <!-- Panel 4: Upload Files (PDF, EPUB, DOCX, TXT) -->
+      <div class="source-panel" id="panel-file" role="tabpanel" aria-labelledby="tabBtnFile">
+        <div id="fileDropZone" class="drop-zone" tabindex="0" role="button" aria-label="Chọn hoặc kéo thả tệp sách PDF, EPUB, DOCX hoặc TXT">
+          <div class="drop-icon" aria-hidden="true">📂</div>
+          <p class="drop-title">Chạm để chọn tệp sách từ máy tính hoặc điện thoại</p>
+          <p class="drop-sub">Hỗ trợ đầy đủ <strong>.PDF</strong>, <strong>.EPUB</strong>, <strong>.DOCX</strong> và <strong>.TXT</strong> (đọc trực tiếp trên trình duyệt, không tải dữ liệu riêng tư đi nơi khác)</p>
+          <input type="file" id="bookFileInput" accept=".pdf,.epub,.docx,.txt,text/plain,application/pdf,application/epub+zip,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
+        </div>
+        <div id="fileStatus" class="status-box hidden" aria-live="polite"></div>
+      </div>
+
+      <!-- Panel 5: Direct Text & Voice Dictation -->
+      <div class="source-panel" id="panel-text" role="tabpanel" aria-labelledby="tabBtnText">
+        <div class="text-form-grid">
+          <div>
+            <label for="manualTitleInput" class="field-label">Tên sách hoặc tiêu đề bài đọc (không bắt buộc):</label>
+            <input type="text" id="manualTitleInput" class="big-input" placeholder="Ví dụ: Chương 1 — Bài học sức khỏe mỗi sáng">
+          </div>
+          <div>
+            <div class="label-with-action">
+              <label for="manualContentInput" class="field-label">Dán văn bản (tiếng Việt hoặc tiếng Anh) hay bấm micro để đọc thành chữ:</label>
+              <button type="button" id="voiceDictateBtn" class="btn-sm btn-soft">🎙️ Đọc bằng giọng nói</button>
+            </div>
+            <textarea id="manualContentInput" class="big-textarea" rows="6" placeholder="Dán đoạn sách, bài báo hoặc lời ghi chú của bạn vào đây... Nếu là tiếng Anh, ứng dụng sẽ tự động dịch sang tiếng Việt song ngữ và chắt lọc thành 5 tầng tinh hoa."></textarea>
+          </div>
+          <div class="btn-row">
+            <button type="button" id="manualProcessBtn" class="btn-lg btn-brand">✨ Dịch, Chắt Lọc 5 Tầng &amp; Nghe Ngay</button>
+            <button type="button" id="manualClearBtn" class="btn-lg btn-outline">Xóa trắng</button>
+          </div>
+        </div>
+        <div id="manualStatus" class="status-box hidden" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Main 2-Column Workspace: Curated & Saved Library + Active 5-Tier Book Reader -->
+    <div class="workspace-grid">
+      <!-- Left Column: Library Shelf (12 Built-in Classics + User Saved Offline Books) -->
+      <aside id="librarySection" class="card library-panel" aria-labelledby="libraryHeading">
+        <div class="library-head">
+          <h2 id="libraryHeading" class="section-title">Tủ Sách Tinh Hoa</h2>
+          <div class="library-switch" role="tablist" aria-label="Chuyển giữa tủ sách mẫu và sách đã lưu">
+            <button type="button" class="mini-tab active" data-lib-mode="curated" role="tab" aria-selected="true">📚 Cài sẵn (<span id="curatedCount">12</span>)</button>
+            <button type="button" class="mini-tab" data-lib-mode="saved" role="tab" aria-selected="false">💾 Đã lưu (<span id="savedCount">0</span>)</button>
+          </div>
+        </div>
+
+        <div class="library-filter-row">
+          <label for="libraryFilterInput" class="sr-only">Tìm nhanh trong tủ sách</label>
+          <input type="search" id="libraryFilterInput" class="compact-input" placeholder="🔎 Lọc tên sách, tác giả, chủ đề...">
+        </div>
+
+        <div id="categoryPills" class="category-pills" role="group" aria-label="Lọc theo chủ đề"></div>
+
+        <div id="bookShelfList" class="book-shelf-list" aria-live="polite">
+          <!-- Populated dynamically from books-library.json and IndexedDB -->
+        </div>
+      </aside>
+
+      <!-- Right Column: Active Book 5-Tier Reader & Interactive Karaoke -->
+      <article id="readerSection" class="card reader-panel" aria-live="polite">
+        <!-- Active Book Header -->
+        <div class="book-hero">
+          <div id="activeBookCover" class="active-cover" aria-hidden="true">
+            <span class="cover-badge" id="activeCoverBadge">Tinh hoa</span>
+            <strong class="cover-title-mini" id="activeCoverTitle">Nhân Tố Enzyme</strong>
+            <span class="cover-author-mini" id="activeCoverAuthor">BS. Hiromi Shinya</span>
+          </div>
+
+          <div class="book-hero-meta">
+            <div class="meta-badges">
+              <span id="activeBookCategory" class="cat-badge">Sức khỏe chủ động</span>
+              <span id="activeBookTime" class="time-badge">⏱️ ~6 phút nghe</span>
+              <span id="activeBookSourceBadge" class="source-badge hidden">Nguồn ngoài</span>
+            </div>
+            <h2 id="activeBookTitle" class="active-book-title">Nhân Tố Enzyme</h2>
+            <p id="activeBookSub" class="active-book-sub">BS. Hiromi Shinya • The Enzyme Factor (2005)</p>
+
+            <div class="book-hero-actions">
+              <button type="button" id="heroPlayBtn" class="btn-lg btn-play-hero">
+                ▶ Nghe Sách Này Ngay
+              </button>
+              <button type="button" id="toggleVinylModeBtn" class="btn-md btn-soft" title="Chuyển chế độ Đĩa nhạc tập trung hoặc Hiện lời Karaoke">
+                💿 Đĩa nghe tập trung
+              </button>
+              <label class="bilingual-toggle" id="bilingualToggleWrap">
+                <input type="checkbox" id="bilingualCheckbox">
+                <span>🌐 Song ngữ (Gốc – Việt)</span>
+              </label>
+            </div>
+
+            <div class="book-utility-bar">
+              <button type="button" id="copySummaryBtn" class="util-btn">📋 Sao chép tóm tắt</button>
+              <button type="button" id="downloadTxtBtn" class="util-btn">⬇️ Tải file đọc (.txt)</button>
+              <button type="button" id="saveBookOfflineBtn" class="util-btn">💾 Lưu nghe Offline</button>
+              <button type="button" id="shareBookBtn" class="util-btn">📤 Chia sẻ sách này</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Silent Shield Reassurance -->
+        <div class="silent-shield" id="silentShieldBanner" role="status">
+          <span aria-hidden="true">🔕</span>
+          <span>Đang ở chế độ Im Lặng — Ứng dụng chỉ cất tiếng khi bạn chủ động bấm nút <strong>Nghe</strong> hoặc chạm vào một câu văn.</span>
+        </div>
+
+        <!-- Optional Spinning Vinyl Audio Stage (for eyes-free relaxing listening) -->
+        <div id="vinylStage" class="vinyl-stage hidden" aria-label="Chế độ nghe tập trung">
+          <div class="vinyl-disc" id="vinylDiscVisual">
+            <div class="vinyl-grooves"></div>
+            <div class="vinyl-label">
+              <span id="vinylLabelTitle">Sách Tinh Hoa</span>
+              <small id="vinylLabelAuthor">Dr Xuân Hạnh</small>
+            </div>
+          </div>
+          <p id="vinylCurrentSentence" class="vinyl-caption">Bấm nút ▶ Nghe bên dưới để bắt đầu thưởng thức cuốn sách bằng giọng đọc êm dịu.</p>
+          <button type="button" id="exitVinylBtn" class="btn-md btn-outline">📖 Hiện lại lời chạy chữ Karaoke</button>
+        </div>
+
+        <!-- 5-Tier Content Tabs -->
+        <div id="fiveTierContainer">
+          <div class="tier-tabs" role="tablist" aria-label="5 tầng chắt lọc nội dung tinh hoa">
+            <button type="button" class="tier-tab active" role="tab" aria-selected="true" data-tier="1">
+              <span class="tier-num">1</span> Tổng quan
+            </button>
+            <button type="button" class="tier-tab" role="tab" aria-selected="false" data-tier="2">
+              <span class="tier-num">2</span> Luận điểm
+            </button>
+            <button type="button" class="tier-tab" role="tab" aria-selected="false" data-tier="3">
+              <span class="tier-num">3</span> Trích dẫn
+            </button>
+            <button type="button" class="tier-tab" role="tab" aria-selected="false" data-tier="4">
+              <span class="tier-num">4</span> Thân–Tâm–Trí
+            </button>
+            <button type="button" class="tier-tab" role="tab" aria-selected="false" data-tier="5">
+              <span class="tier-num">5</span> Toàn văn
+            </button>
+          </div>
+
+          <div class="tier-listening-bar">
+            <span id="tierHintText" class="tier-hint">💡 Chạm trực tiếp vào bất kỳ đoạn chữ nào để nghe đọc từ đúng vị trí đó.</span>
+            <div class="tier-listen-actions">
+              <button type="button" id="playCurrentTierBtn" class="btn-sm btn-brand">▶ Nghe thẻ này</button>
+              <button type="button" id="playAllTiersBtn" class="btn-sm btn-soft">🎧 Nghe trọn 5 tầng</button>
+            </div>
+          </div>
+
+          <div id="tierContentArea" class="tier-content-area">
+            <!-- Dynamically rendered 5-tier content with clickable karaoke items -->
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <footer class="site-footer">
+      <p><strong>Trợ Lý Dịch &amp; Nghe Sách Tinh Hoa — Dr Xuân Hạnh</strong></p>
+      <p>Thiết kế riêng cho cộng đồng yêu sách, tri thức Thân – Tâm – Trí &amp; Y học thường thức • Chạy 100% trên trình duyệt, không cần khóa API.</p>
+    </footer>
+  </main>
+
+  <!-- Sticky Bottom Multimedia Audio Player Dock -->
+  <section class="player-dock" id="playerDock" aria-label="Trình phát âm thanh nghe sách">
+    <div class="container player-dock-inner">
+      <!-- Top Progress & Now Playing Row -->
+      <div class="player-progress-row">
+        <div class="now-playing-info">
+          <span class="playing-dot" id="playingIndicatorDot" aria-hidden="true"></span>
+          <strong id="playerNowTitle" class="now-title">Sẵn sàng nghe sách</strong>
+          <span id="playerChunkCounter" class="chunk-counter">Đoạn 0 / 0</span>
+        </div>
+        <div class="progress-slider-wrap">
+          <input type="range" id="playerSeekSlider" min="0" max="100" value="0" step="1" aria-label="Thanh kéo tiến độ đoạn đang đọc">
+          <span id="playerTimeEstimate" class="time-est">00:00 / 00:00</span>
+        </div>
+        <button type="button" id="mobileExpandPlayerBtn" class="mobile-expand-btn" aria-expanded="false" aria-label="Mở rộng điều khiển âm thanh">
+          🎛️ Tùy chỉnh ▲
+        </button>
+      </div>
+
+      <!-- Primary Transport Controls -->
+      <div class="player-controls-row">
+        <div class="transport-group">
+          <button type="button" id="prevChunkBtn" class="player-btn" title="Lùi đoạn trước">⏮ Lùi</button>
+          <button type="button" id="playPauseBtn" class="player-btn player-btn-main" title="Phát hoặc Tạm dừng">▶ Nghe</button>
+          <button type="button" id="stopAudioBtn" class="player-btn" title="Dừng hẳn">⏹ Dừng</button>
+          <button type="button" id="nextChunkBtn" class="player-btn" title="Tiến đoạn tiếp theo">Tiến ⏭</button>
+        </div>
+
+        <!-- Secondary Settings (Collapsible on mobile for space efficiency) -->
+        <div class="player-settings-group" id="playerSettingsGroup">
+          <label class="setting-pill">
+            <span>🗣️ Giọng:</span>
+            <select id="voiceSelect" aria-label="Chọn giọng đọc">
+              <option value="">Tự động (Tiếng Việt)</option>
+            </select>
+          </label>
+
+          <label class="setting-pill">
+            <span>⚡ Tốc độ:</span>
+            <select id="speedSelect" aria-label="Chọn tốc độ đọc">
+              <option value="0.8">0.8x (Chậm êm)</option>
+              <option value="1" selected>1.0x (Chuẩn)</option>
+              <option value="1.15">1.15x (Nhanh vừa)</option>
+              <option value="1.3">1.3x (Nhanh)</option>
+              <option value="1.5">1.5x (Rất nhanh)</option>
+            </select>
+          </label>
+
+          <label class="setting-pill">
+            <span>😴 Hẹn tắt ngủ:</span>
+            <select id="sleepTimerSelect" aria-label="Hẹn giờ tắt đi ngủ">
+              <option value="0" selected>Không hẹn</option>
+              <option value="15">15 phút</option>
+              <option value="30">30 phút</option>
+              <option value="60">60 phút</option>
+            </select>
+          </label>
+
+          <span id="sleepCountdownBadge" class="sleep-badge hidden" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Favorites Notebook Modal -->
+  <div id="notebookModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="notebookModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="notebookModalTitle">💛 Sổ Tay Tâm Đắc — Dr Xuân Hạnh</h3>
+        <button type="button" class="modal-close" id="closeNotebookBtn" aria-label="Đóng sổ tay">✕</button>
+      </div>
+      <div id="notebookList" class="notebook-list"></div>
+      <div class="modal-foot">
+        <button type="button" id="listenNotebookBtn" class="btn-md btn-brand">▶ Nghe các câu tâm đắc</button>
+        <button type="button" id="copyNotebookBtn" class="btn-md btn-soft">📋 Sao chép toàn bộ</button>
+        <button type="button" id="downloadNotebookBtn" class="btn-md btn-outline">⬇️ Tải về (.txt)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Share Modal (Fallback for Desktop & Easy Instructions) -->
+  <div id="shareModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <div class="modal-card modal-compact">
+      <div class="modal-head">
+        <h3 id="shareModalTitle">📤 Gửi Tặng Bạn Bè &amp; Đồng Đội</h3>
+        <button type="button" class="modal-close" id="closeShareBtn" aria-label="Đóng hộp chia sẻ">✕</button>
+      </div>
+      <p class="modal-desc">Chỉ cần gửi đường link công khai duy nhất bên dưới qua Zalo, Messenger hoặc Facebook — bạn bè bấm vào là nghe sách ngay, không cần cài đặt phức tạp hay nhập bất kỳ mã khóa nào.</p>
+      <div class="share-link-box">
+        <input type="text" id="shareUrlInput" readonly class="big-input" aria-label="Đường link chia sẻ ứng dụng">
+        <button type="button" id="copyShareUrlBtn" class="btn-md btn-brand">📋 Sao chép link</button>
+      </div>
+      <div class="install-guide-box">
+        <strong>📲 Mẹo cài ra Màn hình chính điện thoại (chạm 1 lần là mở):</strong>
+        <ul>
+          <li><strong>iPhone (Safari):</strong> Bấm biểu tượng <em>Chia sẻ (ô vuông có mũi tên lên)</em> → chọn <em>"Thêm vào MH chính"</em>.</li>
+          <li><strong>Android (Chrome):</strong> Bấm dấu <em>3 chấm góc trên phải</em> → chọn <em>"Cài đặt ứng dụng"</em> hoặc <em>"Thêm vào màn hình chính"</em>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastEl" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

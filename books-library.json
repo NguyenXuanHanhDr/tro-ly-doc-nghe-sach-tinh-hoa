@@ -1,0 +1,1057 @@
+{
+  "version": "2026.12.14",
+  "curator": "Dr Xuân Hạnh",
+  "categories": [
+    "Tất cả",
+    "Sức khỏe chủ động",
+    "Tâm an",
+    "Trí sáng",
+    "Lịch sử & Kỹ năng sống"
+  ],
+  "books": [
+    {
+      "id": "nhan-to-enzyme",
+      "title": "Nhân Tố Enzyme",
+      "originalTitle": "The Enzyme Factor",
+      "author": "BS. Hiromi Shinya",
+      "year": 2005,
+      "category": "Sức khỏe chủ động",
+      "readingMinutes": 6,
+      "coverGradient": "linear-gradient(135deg, #1B4D3E 0%, #2D6A4F 55%, #52796F 100%)",
+      "coverBadge": "Y học thường thức",
+      "tags": [
+        "Đường ruột",
+        "Dinh dưỡng",
+        "Enzyme diệu kỳ",
+        "Phòng bệnh"
+      ],
+      "overview": "Đúc kết hơn 40 năm nội soi đường tiêu hóa cho hơn 300.000 bệnh nhân tại Nhật Bản và Hoa Kỳ, Bác sĩ Hiromi Shinya chỉ ra rằng sức khỏe đường ruột chính là tấm gương phản chiếu tuổi thọ của mỗi con người. Cơ thể chúng ta sở hữu một nguồn 'enzyme diệu kỳ' có hạn; cách ăn uống, uống nước, hít thở và trạng thái tinh thần mỗi ngày quyết định việc ta đang bảo tồn hay tiêu hao sớm nguồn sinh lực quý giá đó.",
+      "keyPoints": [
+        {
+          "title": "1. Khái niệm Enzyme diệu kỳ",
+          "detail": "Cơ thể tạo ra hàng nghìn loại enzyme chuyên biệt từ một nguồn enzyme nguyên mẫu duy nhất. Khi bạn lạm dụng rượu bia, thuốc lá, thức ăn công nghiệp hay căng thẳng kéo dài, nguồn dự trữ này cạn kiệt nhanh chóng."
+        },
+        {
+          "title": "2. Đường ruột đẹp — Cơ thể khỏe mạnh",
+          "detail": "Người khỏe mạnh có niêm mạc ruột hồng hào, mềm mại, không tồn đọng chất thải. Đường ruột đóng góp phần lớn sức mạnh hệ miễn dịch và khả năng tự chữa lành của cơ thể."
+        },
+        {
+          "title": "3. Tỷ lệ vàng thực dưỡng 85% thực vật – 15% động vật",
+          "detail": "Nên ưu tiên ngũ cốc nguyên cám, rau củ quả tươi theo mùa, các loại đậu hạt; hạn chế thịt đỏ, đồ chiên rán nhiều dầu tinh luyện và thực phẩm quá nhiều đường."
+        },
+        {
+          "title": "4. Nghệ thuật nhai kỹ và uống nước đúng giờ",
+          "detail": "Nhai kỹ từ 30 đến 50 lần giúp trộn đều enzyme tiêu hóa từ nước bọt và giảm gánh nặng cho dạ dày. Uống nước tốt trước bữa ăn 1 giờ và tránh uống nhiều nước ngay khi đang ăn."
+        },
+        {
+          "title": "5. Sức mạnh của giấc ngủ trưa ngắn và tâm thái biết ơn",
+          "detail": "Nghỉ trưa 20–30 phút sau bữa ăn giúp phục hồi hệ thần kinh phó giao cảm. Sự vui vẻ, tình yêu thương và lòng biết ơn kích hoạt cơ chế tự bảo vệ tế bào."
+        },
+        {
+          "title": "6. Y học dự phòng quan trọng hơn chữa triệu chứng",
+          "detail": "Thuốc tây có vai trò cứu sinh trong cấp cứu, nhưng để khỏe bền vững ở tuổi trung niên và cao niên, thay đổi thói quen sống mỗi ngày mới là liều thuốc gốc rễ."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Con người khỏe mạnh hay bệnh tật phụ thuộc vào những gì họ ăn, uống và suy nghĩ mỗi ngày.",
+          "orig": "Whether a person stays healthy or falls ill depends on what they eat, drink, and think every day."
+        },
+        {
+          "vi": "Sức khỏe thật sự không đến từ những viên thuốc đắt tiền, mà đến từ sự tôn trọng nhịp sinh học tự nhiên của cơ thể.",
+          "orig": "True health does not come from expensive pills, but from respecting the natural rhythm of the human body."
+        },
+        {
+          "vi": "Một đường ruột sạch sẽ, hồng hào là nền móng vững chắc nhất cho tuổi thọ dài lâu và tinh thần minh mẫn.",
+          "orig": "A clean, vibrant intestinal tract is the firmest foundation for longevity and a clear mind."
+        },
+        {
+          "vi": "Khi bạn mỉm cười với lòng biết ơn, các enzyme tự chữa lành trong cơ thể được đánh thức mạnh mẽ nhất.",
+          "orig": "When you smile with gratitude, the self-healing enzymes within your body awaken most powerfully."
+        }
+      ],
+      "applications": {
+        "than": "Mỗi sáng thức dậy uống 1–2 cốc nước ấm từ tốn; ăn chậm, nhai kỹ từng miếng cơm; tăng cường rau xanh, hạt nguyên cám và cá thay vì thịt đỏ nướng nhiều dầu mỡ; ăn tối trước khi ngủ ít nhất 3 tiếng.",
+        "tam": "Tránh vừa ăn vừa lo âu hay tranh cãi. Trước mỗi bữa ăn, dành 10 giây hít thở sâu và cảm ơn nguồn thực phẩm nuôi dưỡng cơ thể mình.",
+        "tri": "Chủ động lắng nghe tín hiệu cơ thể (giấc ngủ, đại tiện, mức năng lượng) và khám tầm soát tiêu hóa định kỳ theo hướng dẫn bác sĩ thay vì đợi có triệu chứng nặng."
+      },
+      "paragraphs": [
+        {
+          "vi": "Trong suốt hơn bốn thập kỷ làm công tác nội soi tiêu hóa tại Nhật Bản và Hoa Kỳ, Bác sĩ Hiromi Shinya nhận ra một sự thật giản dị nhưng sâu sắc: trạng thái bên trong dạ dày và đại tràng phản ánh trung thực nhất lối sống cũng như tuổi sinh học của mỗi con người.",
+          "orig": "Over four decades of performing gastrointestinal endoscopies in Japan and the United States, Dr. Hiromi Shinya discovered a simple yet profound truth: the inner condition of our stomach and colon honestly reflects our lifestyle and biological age."
+        },
+        {
+          "vi": "Cơ thể chúng ta là một kỳ quan tự chữa lành nhờ vào hệ thống enzyme phong phú. Tuy nhiên, nguồn enzyme nền tảng không phải là vô tận. Mỗi lần chúng ta ăn quá no vào đêm muộn, hút thuốc, uống nhiều rượu bia hoặc chịu đựng căng thẳng triền miên, cơ thể buộc phải huy động ồ ạt enzyme để giải độc, khiến nguồn dự trữ cho miễn dịch và tái tạo tế bào bị hao hụt.",
+          "orig": "Our body is a self-healing miracle powered by a rich network of enzymes. Yet our foundational enzyme reserve is not limitless. Every late heavy meal, cigarette, excessive drink, or prolonged stress forces the body to spend enzymes on detoxification, depleting reserves meant for immunity and cellular renewal."
+        },
+        {
+          "vi": "Nguyên tắc dinh dưỡng cốt lõi mà ông khuyên mọi người thực hành là duy trì khoảng 85 phần trăm thực phẩm có nguồn gốc thực vật tươi sống, giàu chất xơ, và chỉ khoảng 15 phần trăm thực phẩm từ động vật, ưu tiên cá nhỏ hơn thịt động vật thân nhiệt cao.",
+          "orig": "The core nutritional principle he recommends is keeping about 85 percent of the diet from fresh, fiber-rich plant foods and about 15 percent from animal sources, favoring fish over warm-blooded red meats."
+        },
+        {
+          "vi": "Một thói quen tưởng chừng nhỏ bé nhưng lại vô cùng kỳ diệu là nhai thật kỹ thức ăn. Khi ta nhai từ ba mươi đến năm mươi lần mỗi miếng, thức ăn được nghiền mịn, hòa trộn với enzyme amylase trong nước bọt, nhờ đó dạ dày và ruột non hấp thu dưỡng chất trọn vẹn mà không bị quá tải.",
+          "orig": "A seemingly small yet miraculous habit is chewing food thoroughly. Chewing thirty to fifty times per bite breaks food down finely and mixes it with salivary amylase, allowing the stomach and intestines to absorb nutrients effortlessly."
+        },
+        {
+          "vi": "Nước tốt đóng vai trò như dòng suối thanh lọc tế bào. Hãy uống từ một đến hai cốc nước ấm ngay sau khi thức dậy vào buổi sáng, và uống trước các bữa ăn khoảng một giờ để dịch vị không bị pha loãng trong lúc tiêu hóa.",
+          "orig": "Good water acts like a cleansing spring for our cells. Drink one to two glasses of warm water upon waking in the morning, and hydrate about an hour before meals so digestive juices are not diluted."
+        },
+        {
+          "vi": "Cuối cùng, Bác sĩ Shinya nhấn mạnh rằng không một thực đơn khoa học nào có thể thay thế được một trái tim bình an. Người biết sống vui vẻ, yêu thương gia đình, giữ tinh thần lạc quan và vận động điều độ mỗi ngày luôn có sức đề kháng vượt trội và một tuổi già an khang, minh mẫn.",
+          "orig": "Finally, Dr. Shinya emphasizes that no scientific diet can replace a peaceful heart. Those who live joyfully, love their families, stay optimistic, and exercise moderately each day consistently enjoy stronger immunity and a vibrant, clear-minded later life."
+        }
+      ]
+    },
+    {
+      "id": "hieu-ve-trai-tim",
+      "title": "Hiểu Về Trái Tim",
+      "originalTitle": "Understanding the Heart",
+      "author": "Thiền sư Thích Minh Niệm",
+      "year": 2011,
+      "category": "Tâm an",
+      "readingMinutes": 6,
+      "coverGradient": "linear-gradient(135deg, #7C2D12 0%, #B45309 60%, #D97706 100%)",
+      "coverBadge": "Chữa lành tâm hồn",
+      "tags": [
+        "Bình an",
+        "Cảm xúc",
+        "Chánh niệm",
+        "Yêu thương"
+      ],
+      "overview": "Với giọng văn nhẹ nhàng, ấm áp và thấu hiểu sâu sắc tâm lý con người Việt Nam, Thiền sư Thích Minh Niệm giải phẫu 50 trạng thái cảm xúc quen thuộc như Khổ đau, Hạnh phúc, Giận dữ, Buông xả, Bao dung và Biết ơn. Cuốn sách là người bạn đồng hành dịu dàng giúp mỗi người dừng lại giữa nhịp sống vội vã, lắng nghe trái tim mình để sống thảnh thơi và yêu thương đúng cách hơn.",
+      "keyPoints": [
+        {
+          "title": "1. Khổ đau là chất liệu tạo nên hạnh phúc",
+          "detail": "Không có bùn thì không có sen. Khi ta dám nhìn thẳng vào nỗi khổ bằng ánh mắt hiểu biết thay vì chạy trốn, nỗi khổ ấy hóa thành năng lượng cảm thông và trưởng thành."
+        },
+        {
+          "title": "2. Muốn thương đúng cách, trước hết phải hiểu",
+          "detail": "Thương yêu mà thiếu hiểu biết dễ biến thành sự áp đặt làm tổn thương người thân. Hiểu được nỗi khổ và giới hạn của người khác, lòng bao dung sẽ tự nhiên nảy nở."
+        },
+        {
+          "title": "3. Quay về chăm sóc khu vườn tâm của chính mình",
+          "detail": "Ta thường mải mê tìm kiếm hạnh phúc ở bên ngoài hay đòi hỏi người khác thay đổi, trong khi chìa khóa bình an nằm ngay trong cách ta phản ứng với hoàn cảnh."
+        },
+        {
+          "title": "4. Nghệ thuật dừng lại trước cơn giận",
+          "detail": "Khi cơn giận bùng lên, đừng vội nói hay hành động. Chỉ cần thở chậm ba hơi và quay về quan sát cảm giác nóng giận đang đi qua, ta đã giữ gìn được tình thân quý giá."
+        },
+        {
+          "title": "5. Buông xả không phải là bỏ cuộc",
+          "detail": "Buông xả là buông bỏ sự cố chấp, kỳ vọng thái quá và những muộn phiền cũ kỹ để lòng nhẹ nhàng đón nhận hiện tại tươi đẹp."
+        },
+        {
+          "title": "6. Biết đủ là giàu có đích thực",
+          "detail": "Khi biết trân trọng sức khỏe đang có, bữa cơm sum vầy và những người bạn tri kỷ bên cạnh, hạnh phúc có mặt ngay trong từng phút giây hiện tại."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Có hiểu thì mới có thương; càng hiểu sâu thì thương càng rộng lớn và bền lâu.",
+          "orig": "Where there is deep understanding, true love naturally blossoms and endures."
+        },
+        {
+          "vi": "Hạnh phúc không phải là đạt được tất cả những gì ta muốn, mà là biết trân quý những gì ta đang có.",
+          "orig": "Happiness is not getting everything we desire, but cherishing all that is already present."
+        },
+        {
+          "vi": "Đừng đợi đến khi mất đi sức khỏe hay người thương rồi mới hối tiếc vì chưa kịp sống chậm lại.",
+          "orig": "Do not wait until health or loved ones are gone to regret not slowing down sooner."
+        },
+        {
+          "vi": "Một trái tim rộng mở biết bao dung sẽ luôn tìm thấy bình yên giữa cuộc đời nhiều biến động.",
+          "orig": "An open, forgiving heart always finds serenity even amid life's shifting storms."
+        }
+      ],
+      "applications": {
+        "than": "Mỗi sáng hoặc chiều, đi bộ chậm rãi 15 phút trong công viên, cảm nhận từng bước chân chạm đất và hơi thở đều đặn để giải tỏa căng thẳng thần kinh.",
+        "tam": "Thực hành '3 hơi thở bình an' mỗi khi thấy bực bội hay lo âu; cuối ngày viết hoặc nghĩ về 3 điều nhỏ bé khiến mình thấy biết ơn.",
+        "tri": "Khi xảy ra bất đồng trong gia đình, đặt mình vào góc nhìn của con cháu hoặc bạn đời trước khi đưa ra lời khuyên."
+      },
+      "paragraphs": [
+        {
+          "vi": "Cuộc đời mỗi người giống như một dòng sông lớn, có lúc êm đềm phẳng lặng nhưng cũng có đoạn ghềnh thác gập ghềnh. Điều làm nên sự khác biệt giữa người hạnh phúc và người bất an không nằm ở việc cuộc sống có hoàn hảo hay không, mà nằm ở sức chứa rộng lớn của trái tim.",
+          "orig": "Every human life resembles a great river, peaceful at times and turbulent at others. What separates a happy person from an anxious one is not whether life is perfect, but the spaciousness of the heart."
+        },
+        {
+          "vi": "Chúng ta thường tưởng rằng hạnh phúc là khi không còn một chút khổ đau nào. Thế nhưng nhìn kỹ lại, chính những trải nghiệm gian khó, những lần vấp ngã và mất mát đã dạy ta biết quý trọng một giấc ngủ ngon, một lời hỏi thăm ấm áp và một buổi sáng còn đủ khỏe để mỉm cười.",
+          "orig": "We often imagine happiness means the complete absence of suffering. Yet on closer reflection, our hardships and trials are what teach us to treasure a restful sleep, a warm greeting, and a morning when we are healthy enough to smile."
+        },
+        {
+          "vi": "Trong tình cảm gia đình và tình bạn, hiểu luôn là nền móng của thương. Nhiều khi ta thương con cháu, thương bạn đời bằng tất cả tấm lòng, nhưng lại quên lắng nghe xem họ đang cần gì, đang mệt mỏi điều gì. Chỉ cần chậm lại để lắng nghe trọn vẹn, mọi khoảng cách đều dần tan biến.",
+          "orig": "In family and friendship, understanding is always the foundation of love. Sometimes we love deeply yet forget to truly listen to what our loved ones need or carry. Simply slowing down to listen wholeheartedly dissolves every distance."
+        },
+        {
+          "vi": "Mỗi khi cơn giận hay nỗi lo âu gõ cửa, hãy xem chúng như những vị khách tạm thời. Thay vì vội vàng thốt ra lời nặng nề làm rạn nứt tình nghĩa, hãy hít vào thật sâu, thở ra thật êm và mỉm cười nhẹ nhàng với chính mình.",
+          "orig": "Whenever anger or anxiety knocks at the door, treat them as temporary visitors. Instead of speaking harsh words that wound cherished bonds, breathe in deeply, exhale gently, and offer yourself a quiet smile."
+        },
+        {
+          "vi": "Buông xả là món quà lớn nhất ta có thể tự tặng mình ở độ tuổi chín chắn. Buông đi những oán hờn cũ, buông đi nỗi so đo hơn thua, ta sẽ thấy tâm hồn nhẹ bẫng như bầu trời sau cơn mưa rào, trong trẻo và thảnh thơi vô cùng.",
+          "orig": "Letting go is the greatest gift we can give ourselves in our mature years. Releasing old grievances and needless comparisons leaves the spirit as light and clear as the sky after a refreshing rain."
+        },
+        {
+          "vi": "Hạnh phúc không nằm ở một đích đến xa xôi nào cả. Hạnh phúc đang ở ngay đây: trong tách trà nóng buổi sớm, trong trang sách hay đang nghe cùng tri kỷ, và trong một trái tim biết hiểu, biết thương và biết đủ.",
+          "orig": "Happiness does not wait at some distant destination. It is right here: in a warm cup of morning tea, in a meaningful book shared with kindred spirits, and in a heart that understands, loves, and feels content."
+        }
+      ]
+    },
+    {
+      "id": "dac-nhan-tam",
+      "title": "Đắc Nhân Tâm",
+      "originalTitle": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "year": 1936,
+      "category": "Lịch sử & Kỹ năng sống",
+      "readingMinutes": 5,
+      "coverGradient": "linear-gradient(135deg, #1E3A5F 0%, #2C5282 60%, #4A7AB5 100%)",
+      "coverBadge": "Kinh điển giao tiếp",
+      "tags": [
+        "Giao tiếp",
+        "Ứng xử",
+        "Lắng nghe",
+        "Tình bạn"
+      ],
+      "overview": "Ra đời gần một thế kỷ nhưng vẫn giữ nguyên giá trị vượt thời gian, Đắc Nhân Tâm là nghệ thuật thu phục lòng người dựa trên sự chân thành, tôn trọng và thấu cảm. Dale Carnegie khẳng định rằng cách đối xử ấm áp, biết khen ngợi đúng lúc và lắng nghe sâu sắc không chỉ mang lại thành công trong công việc mà còn làm đẹp thêm tình gia đình, tình đồng đội và tình bằng hữu.",
+      "keyPoints": [
+        {
+          "title": "1. Không chỉ trích, oán trách hay than phiền",
+          "detail": "Sự chỉ trích khiến người đối diện dựng lên hàng rào tự vệ và tổn thương lòng tự trọng. Thay vì phê phán, hãy cố gắng thấu hiểu nguyên nhân đằng sau hành động của họ."
+        },
+        {
+          "title": "2. Thành thật khen ngợi và ghi nhận giá trị người khác",
+          "detail": "Khát khao sâu thẳm nhất của con người là được tôn trọng và cảm thấy mình có giá trị. Một lời khen chân thành, cụ thể có sức nâng đỡ tinh thần kỳ diệu."
+        },
+        {
+          "title": "3. Biết lắng nghe và khuyến khích người khác chia sẻ",
+          "detail": "Người biết lắng nghe chăm chú luôn là người trò chuyện cuốn hút nhất. Hãy đặt câu hỏi quan tâm thật lòng đến câu chuyện và niềm vui của đối phương."
+        },
+        {
+          "title": "4. Giữ nụ cười thân thiện và nhớ tên mọi người",
+          "detail": "Nụ cười là sứ giả của thiện chí không tốn một đồng nào. Gọi đúng tên riêng của ai đó là âm thanh ngọt ngào và thân thiết nhất đối với họ."
+        },
+        {
+          "title": "5. Tránh tranh cãi thắng thua vô ích",
+          "detail": "Không ai thực sự thắng trong một cuộc tranh cãi gay gắt: nếu thua thì mất mặt, nếu thắng lại dễ mất đi một người bạn. Hãy tôn trọng ý kiến khác biệt bằng thái độ điềm đạm."
+        },
+        {
+          "title": "6. Góp ý tế nhị và giữ thể diện cho người đối diện",
+          "detail": "Nếu cần nhắc nhở sai sót, hãy bắt đầu bằng điểm tốt của họ, nói về lỗi của chính mình trước và góp ý gián tiếp trong sự riêng tư."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Cách duy nhất để thắng trong một cuộc tranh cãi là tránh không bước vào cuộc tranh cãi ấy.",
+          "orig": "The only way to get the best of an argument is to avoid it."
+        },
+        {
+          "vi": "Bạn có thể kết giao nhiều bạn tốt trong hai tháng bằng cách thật lòng quan tâm đến người khác, hơn là hai năm cố gắng bắt người khác quan tâm đến mình.",
+          "orig": "You can make more friends in two months by becoming interested in other people than you can in two years by trying to get other people interested in you."
+        },
+        {
+          "vi": "Nụ cười không tốn chi phí nào nhưng mang lại giá trị vô cùng to lớn; nó làm giàu cho người nhận mà không làm nghèo đi người trao.",
+          "orig": "A smile costs nothing, but creates much. It enriches those who receive without impoverishing those who give."
+        },
+        {
+          "vi": "Hãy thành thật trong lời khen ngợi và rộng lượng trong sự ghi nhận.",
+          "orig": "Be hearty in your approbation and lavish in your praise."
+        }
+      ],
+      "applications": {
+        "than": "Thả lỏng cơ mặt, tập mỉm cười hiền hậu và giữ giọng nói ấm áp, chậm rãi khi trò chuyện giúp nhịp tim và huyết áp luôn ổn định.",
+        "tam": "Gửi một tin nhắn hỏi thăm chân thành hoặc lời khen ngợi đến một người bạn cũ, người thân hay con cháu mỗi ngày để nuôi dưỡng năng lượng tích cực.",
+        "tri": "Trong các buổi họp mặt bạn bè hay sinh hoạt cộng đồng, ưu tiên lắng nghe trọn vẹn trước khi phát biểu, tìm điểm chung thay vì xoáy vào khác biệt."
+      },
+      "paragraphs": [
+        {
+          "vi": "Đắc Nhân Tâm không phải là những mẹo vặt khéo léo bề ngoài, mà là triết lý sống đặt lòng nhân ái và sự tôn trọng con người làm trung tâm. Dale Carnegie đã dành cả đời quan sát những con người hạnh phúc và thành công nhất để rút ra những nguyên tắc ứng xử mộc mạc nhưng chạm đến trái tim.",
+          "orig": "How to Win Friends and Influence People is not about superficial tricks, but a philosophy of living centered on kindness and respect. Dale Carnegie spent a lifetime observing the happiest, most effective people to distill timeless principles of human connection."
+        },
+        {
+          "vi": "Nguyên tắc đầu tiên và cũng khó nhất là kiềm chế thói quen chê bai hay oán trách. Bất kỳ ai cũng có thể chỉ trích lỗi lầm của người khác, nhưng chỉ những người có bản lĩnh và độ lượng mới đủ kiên nhẫn để cảm thông và tha thứ.",
+          "orig": "The first and hardest principle is restraining the habit of criticism and complaint. Any fool can criticize and condemn, but it takes character and self-control to be understanding and forgiving."
+        },
+        {
+          "vi": "Mỗi con người, dù ở độ tuổi nào hay vị trí nào, đều mang trong mình khát khao được ghi nhận. Khác với lời nịnh bợ sáo rỗng, một lời khen chân thành xuất phát từ sự quan sát tinh tế có thể thắp sáng cả một ngày dài của người đối diện.",
+          "orig": "Every human being, regardless of age or station, carries a deep desire to feel appreciated. Unlike hollow flattery, sincere praise born from genuine observation can brighten another person's entire day."
+        },
+        {
+          "vi": "Một bí quyết giản dị để giữ gìn hòa khí là học cách lắng nghe thật sâu. Khi ta tắt bớt cái tôi nóng vội muốn chứng tỏ mình đúng, mở rộng lòng để nghe trọn tâm sự của người thân và bạn bè, ta không chỉ hiểu họ hơn mà còn trở thành điểm tựa tinh thần đáng quý.",
+          "orig": "A simple secret for preserving harmony is learning to listen deeply. When we quiet the urge to prove ourselves right and open our hearts to hear family and friends fully, we become a cherished source of comfort."
+        },
+        {
+          "vi": "Cuối cùng, hãy luôn giữ thể diện cho người khác, biết nhận lỗi nhanh chóng khi mình sai và gieo đi những nụ cười ấm áp mỗi ngày. Bởi lẽ, điều đọng lại lâu bền nhất trong ký ức mọi người không phải là lý lẽ sắc bén của ta, mà là cảm giác bình yên họ có được khi ở bên cạnh ta.",
+          "orig": "Finally, always let others save face, admit our own mistakes promptly, and share warm smiles each day. What stays longest in people's memory is not how sharp our arguments were, but how peaceful and valued they felt in our company."
+        }
+      ]
+    },
+    {
+      "id": "muon-kiep-nhan-sinh",
+      "title": "Muôn Kiếp Nhân Sinh",
+      "originalTitle": "Many Lives, Many Times",
+      "author": "Nguyên Phong",
+      "year": 2020,
+      "category": "Tâm an",
+      "readingMinutes": 5,
+      "coverGradient": "linear-gradient(135deg, #4A235A 0%, #6C3483 55%, #A569BD 100%)",
+      "coverBadge": "Chiêm nghiệm nhân sinh",
+      "tags": [
+        "Nhân quả",
+        "Hướng thiện",
+        "Tỉnh thức",
+        "Triết lý sống"
+      ],
+      "overview": "Qua những câu chuyện đối thoại sâu sắc giữa tác giả và doanh nhân Thomas, Muôn Kiếp Nhân Sinh mở ra góc nhìn rộng lớn về quy luật Nhân – Quả và sự gắn kết giữa con người với thiên nhiên. Cuốn sách nhắc nhở mỗi cá nhân sống chậm lại, bớt tham cầu, gieo trồng hạt giống thiện lành trong từng ý nghĩ và hành động để kiến tạo tương lai an hòa cho bản thân và thế hệ mai sau.",
+      "keyPoints": [
+        {
+          "title": "1. Luật Nhân – Quả vận hành công bằng và tinh vi",
+          "detail": "Mọi suy nghĩ, lời nói và hành động ngày hôm nay đều là hạt giống gieo cho ngày mai. Không có gì là ngẫu nhiên; gieo nhân lành ắt gặp quả ngọt đúng duyên."
+        },
+        {
+          "title": "2. Con người có quyền tự do lựa chọn để chuyển hóa",
+          "detail": "Quá khứ tạo nên hoàn cảnh hiện tại, nhưng thái độ tỉnh thức và việc thiện hôm nay có thể thay đổi hoàn toàn hướng đi của tương lai."
+        },
+        {
+          "title": "3. Cảnh báo về lòng tham và sự mất cân bằng với tự nhiên",
+          "detail": "Những nền văn minh hùng mạnh nhất cũng có thể suy tàn khi con người chạy theo vật chất mù quáng, đánh mất đạo đức và tàn phá môi trường sống."
+        },
+        {
+          "title": "4. Giá trị của sự tử tế và sẻ chia vô điều kiện",
+          "detail": "Cho đi tri thức, thời gian và lòng nhân hậu là cách tích lũy gia tài bền vững nhất mà thời gian không bao giờ làm hao mòn."
+        },
+        {
+          "title": "5. Sống tỉnh thức giữa thế giới nhiều biến động",
+          "detail": "Đứng trước dịch bệnh, biến đổi khí hậu hay đổi thay xã hội, giữ tâm bình tĩnh, học hỏi không ngừng và sống hài hòa là chiếc neo vững chãi nhất."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Nhân quả đừng đợi thấy mới tin; nhân quả là bảng chỉ đường giúp ta sống thiện lành và sáng suốt hơn mỗi ngày.",
+          "orig": "Do not wait to see cause and effect before believing; it is a compass guiding us to live kindly and wisely each day."
+        },
+        {
+          "vi": "Khi lòng tham dịu xuống, trí tuệ và tình thương sẽ tự nhiên tỏa sáng.",
+          "orig": "When greed subsides, wisdom and compassion naturally shine forth."
+        },
+        {
+          "vi": "Của cải vật chất chỉ theo ta một chặng đường, còn công đức và tình người sẽ ở lại mãi với thời gian.",
+          "orig": "Material wealth walks with us only partway, whereas kindness and virtue endure through time."
+        },
+        {
+          "vi": "Thay đổi thế giới luôn bắt đầu từ việc chuyển hóa chính tâm thức của mỗi con người.",
+          "orig": "Changing the world always begins with transforming one's own heart and mind."
+        }
+      ],
+      "applications": {
+        "than": "Sống giản dị, tiết kiệm tài nguyên nước và thực phẩm, giữ gìn môi trường xanh sạch quanh nhà và tôn trọng nhịp sinh học của tự nhiên.",
+        "tam": "Thực hành '3 điều thiện mỗi ngày': nói một lời ái ngữ, nghĩ một điều bao dung và làm một việc có ích cho người xung quanh.",
+        "tri": "Đọc sách chiêm nghiệm lịch sử và triết học để nhìn sự việc dài hạn hơn, không bị cuốn theo những tin tức tiêu cực nhất thời."
+      },
+      "paragraphs": [
+        {
+          "vi": "Muôn Kiếp Nhân Sinh thu hút hàng triệu độc giả Việt Nam không phải bởi sự huyền bí, mà bởi thông điệp nhân văn sâu sắc về trách nhiệm của mỗi con người đối với cuộc đời mình và cộng đồng xung quanh.",
+          "orig": "Many Lives, Many Times captivates readers not through mystery, but through its deeply humane message about personal responsibility toward our own lives and the wider community."
+        },
+        {
+          "vi": "Quy luật Nhân – Quả thực chất rất gần gũi với khoa học và đời sống: chăm chỉ rèn luyện sức khỏe thì thu được thân thể dẻo dai; gieo lời nói ôn hòa, đối xử chân thành thì gặt hái được gia đình êm ấm và những người bạn tri kỷ.",
+          "orig": "The law of cause and effect is remarkably close to science and everyday life: steady care for health yields vitality; gentle speech and sincerity yield a harmonious home and lifelong friends."
+        },
+        {
+          "vi": "Cuốn sách cũng gióng lên hồi chuông tỉnh thức trước lối sống gấp gáp và lòng tham vô độ. Khi con người chỉ đo đếm giá trị bằng vật chất bên ngoài mà quên nuôi dưỡng đạo đức bên trong, sự thịnh vượng ấy rất dễ mong manh trước những biến cố lớn của thời đại.",
+          "orig": "The book also sounds a wake-up call against hurried living and boundless greed. When humanity measures worth solely by outward wealth while neglecting inner virtue, prosperity becomes fragile in the face of upheaval."
+        },
+        {
+          "vi": "Điều đẹp đẽ nhất mà tác giả Nguyên Phong gửi gắm là niềm hy vọng: không bao giờ là quá muộn để gieo những hạt giống lành. Một ý nghĩ bao dung, một sự giúp đỡ thầm lặng hay một chia sẻ tri thức hữu ích đều góp phần làm thế giới này sáng ấm hơn.",
+          "orig": "The finest gift author Nguyen Phong leaves us is hope: it is never too late to sow wholesome seeds. One forgiving thought, one quiet act of kindness, or one piece of shared wisdom makes the world warmer and brighter."
+        },
+        {
+          "vi": "Sống chậm lại, biết ơn từng ngày đang thở, lan tỏa điều tốt đẹp cho gia đình và bằng hữu — đó chính là cách hóa giải lo âu tuyệt vời nhất để bước đi thanh thản trên hành trình nhân sinh.",
+          "orig": "Slowing down, feeling grateful for each breath, and radiating goodness to family and friends—that is the surest path to walk serenely along life's journey."
+        }
+      ]
+    },
+    {
+      "id": "di-tim-le-song",
+      "title": "Đi Tìm Lẽ Sống",
+      "originalTitle": "Man's Search for Meaning",
+      "author": "BS. Viktor E. Frankl",
+      "year": 1946,
+      "category": "Trí sáng",
+      "readingMinutes": 6,
+      "coverGradient": "linear-gradient(135deg, #2C3E50 0%, #34495E 55%, #5D6D7E 100%)",
+      "coverBadge": "Nghị lực & Tâm lý học",
+      "tags": [
+        "Ý nghĩa sống",
+        "Nghị lực",
+        "Tự do nội tâm",
+        "Liệu pháp Ý nghĩa"
+      ],
+      "overview": "Được viết bởi Bác sĩ tâm thần học Viktor Frankl từ chính trải nghiệm sống sót qua nghịch cảnh khắc nghiệt nhất thế kỷ 20, Đi Tìm Lẽ Sống chứng minh một chân lý bất hủ: Con người có thể chịu đựng bất kỳ hoàn cảnh 'như thế nào' nếu tìm thấy cho mình một lý do 'tại sao' để sống. Cuốn sách khơi dậy sức mạnh tinh thần bền bỉ và quyền tự do lựa chọn thái độ sống trong mọi hoàn cảnh.",
+      "keyPoints": [
+        {
+          "title": "1. Tự do tối hậu là quyền chọn thái độ sống",
+          "detail": "Hoàn cảnh có thể lấy đi nhiều thứ của con người, nhưng không bao giờ có thể tước đoạt quyền tự do cuối cùng: lựa chọn thái độ của chính mình trước nghịch cảnh."
+        },
+        {
+          "title": "2. Khoảng trống kỳ diệu giữa kích thích và phản ứng",
+          "detail": "Giữa điều xảy đến với ta và cách ta đáp lại luôn có một khoảng lặng. Chính trong khoảng lặng ấy tồn tại quyền tự chủ, phẩm giá và sự trưởng thành của con người."
+        },
+        {
+          "title": "3. Ba con đường tìm thấy ý nghĩa cuộc đời",
+          "detail": "Một là tạo ra một công việc hữu ích hoặc cống hiến; hai là trải nghiệm vẻ đẹp thiên nhiên, nghệ thuật và yêu thương ai đó; ba là giữ vững khí phách trước thử thách không thể tránh khỏi."
+        },
+        {
+          "title": "4. Đừng hỏi cuộc đời cho ta gì, hãy hỏi cuộc đời đang cần gì ở ta",
+          "detail": "Thay vì than trách số phận, mỗi ngày hãy tự hỏi mình có thể mang lại niềm vui, sự giúp ích hay tấm gương tốt đẹp nào cho người thân và xã hội."
+        },
+        {
+          "title": "5. Sức mạnh nâng đỡ của tình yêu thương",
+          "detail": "Trong những giờ phút khó khăn nhất, hình ảnh người thân yêu và khát vọng còn được cống hiến trở thành ngọn đèn sưởi ấm giúp con người vượt qua bệnh tật và thử thách."
+        },
+        {
+          "title": "6. Hạnh phúc là hệ quả tự nhiên của việc sống có ý nghĩa",
+          "detail": "Càng đuổi theo hạnh phúc một cách ích kỷ, nó càng chạy xa. Khi bạn tận tâm làm điều có ích cho người khác, hạnh phúc tự nhiên tìm đến."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Người nào có một lý do đủ lớn để sống thì có thể vượt qua gần như mọi nghịch cảnh.",
+          "orig": "He who has a why to live for can bear almost any how."
+        },
+        {
+          "vi": "Khi không còn thay đổi được hoàn cảnh, chúng ta được thách thức để thay đổi chính mình.",
+          "orig": "When we are no longer able to change a situation, we are challenged to change ourselves."
+        },
+        {
+          "vi": "Giữa kích thích và phản ứng luôn có một khoảng trống. Trong khoảng trống đó là quyền năng lựa chọn phản ứng của chúng ta.",
+          "orig": "Between stimulus and response there is a space. In that space is our power to choose our response."
+        },
+        {
+          "vi": "Tình yêu là mục đích cao đẹp và tối hậu mà con người có thể vươn tới.",
+          "orig": "Love is the ultimate and the highest goal to which man can aspire."
+        }
+      ],
+      "applications": {
+        "than": "Khi đối diện với tuổi tác hoặc bệnh lý mạn tính, giữ tinh thần hợp tác điều trị, tập thể dục phù hợp sức mình và tin vào khả năng hồi phục của cơ thể.",
+        "tam": "Ghi nhớ một lý do đẹp đẽ để thức dậy mỗi sáng: chăm sóc một chậu cây, đọc một trang sách hay gửi tặng bạn bè một lời chúc an lành.",
+        "tri": "Chủ động chia sẻ kinh nghiệm sống, tri thức nghề nghiệp hoặc câu chuyện gia đình cho thế hệ trẻ — đó là di sản tinh thần vô giá."
+      },
+      "paragraphs": [
+        {
+          "vi": "Bác sĩ Viktor Frankl không chỉ là một nhà tâm thần học xuất chúng mà còn là nhân chứng sống về sức mạnh phi thường của tinh thần con người. Sau khi bước qua những năm tháng tối tăm nhất của chiến tranh, ông nhận thấy những người giữ được hy vọng và mục đích sống ở phía trước thường có sức đề kháng mạnh mẽ nhất cả về thể chất lẫn tâm hồn.",
+          "orig": "Dr. Viktor Frankl was not only a brilliant psychiatrist but a living witness to the extraordinary power of the human spirit. Emerging from the darkest years of war, he observed that those who held onto hope and a future purpose retained the greatest resilience in both body and mind."
+        },
+        {
+          "vi": "Một trong những phát hiện làm lay động hàng triệu người là khái niệm 'quyền tự do cuối cùng'. Ngay cả khi điều kiện bên ngoài vô cùng eo hẹp, ta vẫn luôn có quyền chọn cách đối diện bằng sự điềm tĩnh, nhân hậu và phẩm giá thay vì buông xuôi hay cay đắng.",
+          "orig": "One of his most moving insights is the concept of 'the last of the human freedoms.' Even when external circumstances are severely constrained, we still hold the freedom to respond with calm, kindness, and dignity rather than despair."
+        },
+        {
+          "vi": "Ở tuổi trung niên và cao tuổi, nhiều người dễ cảm thấy hụt hẫng sau khi nghỉ hưu. Tư tưởng của Frankl mở ra một chân trời mới: ý nghĩa cuộc sống không hề khép lại khi rời nhiệm sở, mà bước sang một chương sâu sắc hơn — chương của sự chiêm nghiệm, yêu thương gia đình, kết nối đồng đội và trao truyền tri thức.",
+          "orig": "In midlife and retirement, many feel a sudden void upon stepping back from formal work. Frankl's insight opens a bright new horizon: life's meaning never ends at retirement; it enters a deeper chapter of reflection, family love, camaraderie, and passing on wisdom."
+        },
+        {
+          "vi": "Theo Frankl, hạnh phúc không phải thứ có thể săn đuổi trực tiếp. Hạnh phúc luôn là hoa trái tự nhiên khi ta quên bớt những lo toan nhỏ nhặt về bản thân để dấn thân vào một công việc ý nghĩa hoặc trao yêu thương cho một ai đó.",
+          "orig": "According to Frankl, happiness cannot be pursued directly; it must ensue. It blossoms naturally as the unintended fruit of dedicating oneself to a meaningful cause or loving another human being."
+        },
+        {
+          "vi": "Mỗi buổi sáng thức dậy, cuộc đời lại đặt trước mắt ta một câu hỏi dịu dàng. Và câu trả lời đẹp nhất không nằm ở lời nói suông, mà nằm ở thái độ sống tử tế, lạc quan và có trách nhiệm ngay trong ngày hôm nay.",
+          "orig": "Each morning we wake, life poses a gentle question before us. The finest answer lies not in grand speeches, but in living kindly, optimistically, and responsibly right here today."
+        }
+      ]
+    },
+    {
+      "id": "tai-sao-chung-ta-ngu",
+      "title": "Tại Sao Chúng Ta Ngủ",
+      "originalTitle": "Why We Sleep",
+      "author": "GS. Matthew Walker",
+      "year": 2017,
+      "category": "Sức khỏe chủ động",
+      "readingMinutes": 6,
+      "coverGradient": "linear-gradient(135deg, #1A237E 0%, #283593 55%, #3F51B5 100%)",
+      "coverBadge": "Khoa học giấc ngủ",
+      "tags": [
+        "Giấc ngủ sâu",
+        "Trí nhớ",
+        "Tim mạch",
+        "Tuổi thọ"
+      ],
+      "overview": "Giáo sư thần kinh học Matthew Walker tổng hợp hơn 20 năm nghiên cứu khoa học để chứng minh rằng giấc ngủ ngon 7–8 giờ mỗi đêm là 'liều thuốc bảo vệ sức khỏe toàn diện và miễn phí nhất của tạo hóa'. Ngủ đủ giúp não bộ dọn sạch độc tố phòng ngừa suy giảm trí nhớ, ổn định huyết áp – đường huyết, tăng cường miễn dịch và giữ cho tâm trạng luôn thư thái.",
+      "keyPoints": [
+        {
+          "title": "1. Giấc ngủ là hệ thống rửa sạch não bộ ban đêm",
+          "detail": "Trong giấc ngủ sâu (NREM), hệ thống glymphatic hoạt động mạnh gấp nhiều lần để đào thải các mảng protein beta-amyloid — yếu tố liên quan trực tiếp đến suy giảm trí nhớ tuổi già."
+        },
+        {
+          "title": "2. Giấc ngủ củng cố trí nhớ và sự minh mẫn",
+          "detail": "Ngủ đủ giúp chuyển thông tin mới học trong ngày từ vùng lưu tạm sang vùng nhớ bền vững, giúp đầu óc tỉnh táo và sáng suốt hơn hẳn vào sáng hôm sau."
+        },
+        {
+          "title": "3. Bảo vệ hệ tim mạch và điều hòa huyết áp",
+          "detail": "Ngủ sâu giúp nhịp tim chậm lại và huyết áp hạ xuống mức nghỉ ngơi sinh lý. Thiếu ngủ kinh niên làm tăng hormone căng thẳng và gây áp lực lên mạch máu."
+        },
+        {
+          "title": "4. Giấc ngủ mơ (REM) là liệu pháp xoa dịu cảm xúc",
+          "detail": "Giai đoạn ngủ mơ giúp não bộ xử lý những lo âu trong ngày, tách bỏ cảm giác đau buồn khỏi ký ức để sáng mai ta thức dậy nhẹ nhõm hơn."
+        },
+        {
+          "title": "5. Caffeine và ánh sáng xanh là kẻ thù thầm lặng của giấc ngủ",
+          "detail": "Caffeine tồn tại trong cơ thể từ 8 đến 10 giờ, còn ánh sáng xanh từ màn hình điện thoại ban đêm ức chế hormone buồn ngủ melatonin."
+        },
+        {
+          "title": "6. Giờ đi ngủ đều đặn quan trọng bậc nhất",
+          "detail": "Đi ngủ và thức dậy vào cùng một khung giờ mỗi ngày giúp đồng hồ sinh học hoạt động nhịp nhàng, dễ vào giấc sâu tự nhiên mà không cần phụ thuộc thuốc."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Giấc ngủ là cây cầu vàng nối liền giữa sức khỏe và tuổi thọ của con người.",
+          "orig": "Sleep is the golden chain that ties health and our bodies together."
+        },
+        {
+          "vi": "Một giấc ngủ ngon trọn vẹn là cách tự nhiên và hiệu quả nhất để tái thiết bộ não và trái tim mỗi ngày.",
+          "orig": "A full night of quality sleep is the single most effective natural reset for our brain and heart every day."
+        },
+        {
+          "vi": "Đừng coi giấc ngủ là sự lãng phí thời gian; đó là khoản đầu tư sinh lời cao nhất cho sự minh mẫn ngày mai.",
+          "orig": "Never view sleep as wasted time; it is the highest-return investment for tomorrow's clarity."
+        },
+        {
+          "vi": "Tắt bớt ánh đèn chói trước khi ngủ một giờ là lời mời dịu dàng nhất gửi tới giấc ngủ sâu.",
+          "orig": "Dimming bright lights an hour before bed is the gentlest invitation you can send to deep sleep."
+        }
+      ],
+      "applications": {
+        "than": "Giữ phòng ngủ mát mẻ, yên tĩnh và tối dịu; tránh trà đặc, cà phê sau 14 giờ chiều; tắm nước ấm hoặc ngâm chân nước ấm 30 phút trước khi lên giường.",
+        "tam": "Tránh xem tin tức căng thẳng trước giờ ngủ; bật chế độ 'Hẹn giờ tắt ngủ 15–30 phút' trên ứng dụng này để nghe một đoạn sách êm dịu đưa vào giấc ngủ nhẹ nhàng.",
+        "tri": "Duy trì lịch ngủ – thức cố định cả ngày thường lẫn cuối tuần; nếu trằn trọc quá 20 phút, hãy ngồi dậy hít thở thư giãn trong ánh đèn vàng ấm rồi quay lại giường."
+      },
+      "paragraphs": [
+        {
+          "vi": "Trong xã hội hiện đại, nhiều người vẫn lầm tưởng rằng ngủ ít mới là chăm chỉ, hay ở tuổi lớn hơn thì cơ thể tự nhiên không cần ngủ nhiều nữa. Nghiên cứu thần kinh học của Giáo sư Matthew Walker khẳng định điều ngược lại: người trung niên và cao tuổi vẫn cần giấc ngủ chất lượng không kém người trẻ để bảo vệ não bộ và tim mạch.",
+          "orig": "In modern society, many mistakenly believe sleeping less shows diligence, or that older adults naturally need less sleep. Neuroscientist Matthew Walker confirms the opposite: middle-aged and older adults need quality sleep just as much to protect brain and cardiovascular health."
+        },
+        {
+          "vi": "Mỗi đêm khi ta chìm vào giấc ngủ sâu, cơ thể không hề 'tắt máy' mà bước vào ca bảo dưỡng tổng thể vô cùng tinh vi. Hệ tim mạch được nghỉ ngơi, đường huyết được điều hòa ổn định, và các tế bào miễn dịch được tăng cường sức chiến đấu.",
+          "orig": "Each night as we enter deep sleep, the body does not shut down—it begins an intricate master maintenance shift. The cardiovascular system rests, blood sugar stabilizes, and immune cells regain full strength."
+        },
+        {
+          "vi": "Đặc biệt kỳ diệu là cơ chế 'làm sạch não bộ' chỉ hoạt động hiệu quả khi ta ngủ sâu. Các dịch não tủy sẽ nhẹ nhàng rửa trôi những chất thải chuyển hóa tích tụ suốt cả ngày dài suy nghĩ, giúp bảo vệ trí nhớ minh mẫn theo năm tháng.",
+          "orig": "Especially remarkable is the brain's cleansing mechanism that peaks during deep sleep. Cerebrospinal fluid gently washes away metabolic waste built up over a full day of thinking, helping preserve sharp memory across the years."
+        },
+        {
+          "vi": "Để nâng niu giấc ngủ tự nhiên, hãy bắt đầu từ những thói quen nhỏ: đón ánh nắng nhẹ buổi sáng khoảng 15 phút để cài đặt đồng hồ sinh học, vận động nhẹ ban ngày nhưng tránh tập quá sát giờ ngủ, và rời xa màn hình điện thoại sáng chói ít nhất 45 phút trước khi nhắm mắt.",
+          "orig": "To nurture natural sleep, start with gentle habits: welcome 15 minutes of morning daylight to set your circadian clock, stay active during the day without exercising right before bed, and step away from bright screens at least 45 minutes before closing your eyes."
+        },
+        {
+          "vi": "Thay vì xem điện thoại trong bóng tối, hãy chọn nghe một trang sách tinh hoa với tốc độ đọc chậm 0.8x cùng chế độ hẹn giờ tắt ngủ. Giọng đọc đều đặn, ấm áp sẽ xoa dịu những dòng suy nghĩ bộn bề và đưa bạn vào giấc ngủ bình an trọn vẹn.",
+          "orig": "Instead of scrolling a bright screen in the dark, try listening to an inspiring book at a gentle 0.8x pace with the sleep timer on. A calm, steady voice quiets racing thoughts and guides you into peaceful, restorative rest."
+        }
+      ]
+    },
+    {
+      "id": "ikigai-song-truong-tho",
+      "title": "Ikigai — Bí Mật Sống Trường Thọ Và Hạnh Phúc Của Người Nhật",
+      "originalTitle": "Ikigai: The Japanese Secret to a Long and Happy Life",
+      "author": "Héctor García & Francesc Miralles",
+      "year": 2016,
+      "category": "Sức khỏe chủ động",
+      "readingMinutes": 5,
+      "coverGradient": "linear-gradient(135deg, #9B2226 0%, #BB3E03 55%, #CA6702 100%)",
+      "coverBadge": "Trường thọ Okinawa",
+      "tags": [
+        "Ikigai",
+        "Sống thọ",
+        "Lẽ sống",
+        "Hara Hachi Bu"
+      ],
+      "overview": "Từ chuyến khảo sát thực tế tại làng Ogimi trên đảo Okinawa — nơi có tỷ lệ người sống trên 100 tuổi khỏe mạnh cao bậc nhất thế giới — cuốn sách giải mã triết lý 'Ikigai' (lý do để thức dậy mỗi sáng). Bí quyết sống thọ của người Nhật không nằm ở phương thuốc bí truyền nào, mà ở sự kết hợp hài hòa giữa ăn uống vừa đủ, vận động nhẹ nhàng mỗi ngày, tình bạn gắn kết và niềm vui cống hiến không bao giờ nghỉ hưu.",
+      "keyPoints": [
+        {
+          "title": "1. Tìm thấy Ikigai của riêng mình",
+          "detail": "Ikigai là điểm giao thoa giữa điều bạn yêu thích, điều bạn làm tốt, điều cuộc đời cần và niềm vui bạn trao đi mỗi ngày — dù nhỏ bé như chăm vườn, nấu ăn hay dạy bảo con cháu."
+        },
+        {
+          "title": "2. Quy tắc ăn no 80% (Hara Hachi Bu)",
+          "detail": "Người dân Okinawa luôn dừng đũa khi thấy lưng bụng khoảng 8 phần no, giúp giảm áp lực chuyển hóa, chống lão hóa tế bào và giữ thân thể nhẹ nhõm."
+        },
+        {
+          "title": "3. Duy trì vòng tròn bạn bè thân thiết (Moai)",
+          "detail": "Những nhóm bạn tri kỷ thường xuyên gặp gỡ, uống trà, hỏi thăm và nương tựa nhau lúc khó khăn là liều thuốc tinh thần chống cô đơn hữu hiệu nhất."
+        },
+        {
+          "title": "4. Vận động nhẹ nhàng liên tục thay vì ngồi yên một chỗ",
+          "detail": "Không cần tập nặng quá sức; đi bộ, làm vườn, tập dưỡng sinh, thái cực quyền và tự tay chăm lo sinh hoạt giúp cơ xương khớp dẻo dai suốt đời."
+        },
+        {
+          "title": "5. Sống chậm, kết nối thiên nhiên và giữ nụ cười",
+          "detail": "Tránh vội vã hấp tấp, dành thời gian tắm nắng sớm, nghe tiếng chim hót và đón nhận tuổi tác bằng thái độ lạc quan, biết ơn."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Chỉ có luôn giữ mình bận rộn với những điều có ích mới khiến ta muốn sống đến một trăm tuổi.",
+          "orig": "Only staying active in meaningful ways will make you want to live a hundred years."
+        },
+        {
+          "vi": "Hãy ăn đến khi no khoảng tám mươi phần trăm — dạ dày nhẹ nhàng thì thân tâm mới thanh thoát.",
+          "orig": "Fill your belly only to eighty percent—a light stomach brings a light body and clear spirit."
+        },
+        {
+          "vi": "Những người bạn tốt chính là liều thuốc trường sinh quý giá nhất mà không hiệu thuốc nào bán.",
+          "orig": "Good friends are the finest elixir of longevity that no pharmacy can ever sell."
+        },
+        {
+          "vi": "Đừng vội vã; khi ta đi chậm lại, cuộc đời tự nhiên trở nên rộng rãi và tươi đẹp hơn.",
+          "orig": "Take it slow; when you unhurry your pace, life naturally becomes richer and more beautiful."
+        }
+      ],
+      "applications": {
+        "than": "Thực hành quy tắc ăn no 80% trong mỗi bữa cơm, uống trà xanh dịu nhẹ buổi sáng và dành 30 phút vận động dưỡng sinh hoặc đi bộ mỗi ngày.",
+        "tam": "Duy trì một nhóm 'Moai' của riêng mình: nhóm bạn đồng môn, đồng đội, câu lạc bộ đọc sách hoặc nhóm đi bộ để trò chuyện và động viên nhau thường xuyên.",
+        "tri": "Luôn giữ ít nhất một sở thích nuôi dưỡng trí óc: đọc và nghe sách tinh hoa, viết hồi ký, học một kỹ năng công nghệ nhỏ hay trồng cây cảnh."
+      },
+      "paragraphs": [
+        {
+          "vi": "Trên hòn đảo Okinawa xanh mát của Nhật Bản, nhiều cụ ông cụ bà chín mươi, một trăm tuổi vẫn tự tay chăm sóc mảnh vườn nhỏ, đạp xe đi thăm hàng xóm và nở nụ cười rạng rỡ mỗi sáng. Khi được hỏi bí quyết sống lâu, họ đều mỉm cười nhắc đến một từ giản dị: Ikigai.",
+          "orig": "On the lush Japanese island of Okinawa, many ninety- and hundred-year-olds still tend small gardens, visit neighbors, and greet each morning with radiant smiles. Asked for their secret to longevity, they warmly mention one simple word: Ikigai."
+        },
+        {
+          "vi": "Ikigai có nghĩa là niềm vui và lẽ sống khiến bạn hào hứng bước xuống giường mỗi buổi sớm. Điều thú vị là trong tiếng Nhật truyền thống vốn không có khái niệm 'nghỉ hưu hoàn toàn' theo nghĩa buông bỏ mọi hoạt động; thay vào đó, họ tiếp tục làm những công việc nhẹ nhàng mang lại niềm vui cho mình và ích lợi cho mọi người.",
+          "orig": "Ikigai means the joy and purpose that makes you eager to rise each morning. Remarkably, traditional Okinawan culture has no word for idle retirement; instead, elders stay gently engaged in meaningful activities that bring joy to themselves and others."
+        },
+        {
+          "vi": "Bí quyết ăn uống Hara Hachi Bu — chỉ ăn no khoảng 80 phần trăm — là một minh triết sức khỏe đáng quý. Khi ta dừng lại trước lúc quá no, hệ tiêu hóa vận hành êm ái, đường huyết ổn định và cơ thể giữ được sự nhẹ nhàng, sảng khoái suốt cả ngày.",
+          "orig": "The dietary wisdom of Hara Hachi Bu—eating until 80 percent full—is a priceless health principle. Stopping before fullness keeps digestion smooth, stabilizes blood sugar, and leaves the body light and energized."
+        },
+        {
+          "vi": "Không kém phần quan trọng là văn hóa Moai — những nhóm bạn gắn bó trọn đời. Họ cùng nhau uống trà, chia sẻ chuyện vui buồn và quan tâm nhau mỗi khi trái gió trở trời. Sự gắn kết cộng đồng ấy bảo vệ trái tim khỏi nỗi cô đơn và tiếp thêm sức mạnh sống kỳ diệu.",
+          "orig": "Equally vital is the culture of Moai—lifelong circles of supportive friends. They gather for tea, share joys and sorrows, and look out for one another in hard times. This warmth of community shields the heart from loneliness and adds vibrant years to life."
+        },
+        {
+          "vi": "Dù chúng ta đang ở đâu trên dải đất Việt Nam, ta đều có thể tạo dựng một 'Okinawa thu nhỏ' cho riêng mình: ăn lành, sống chậm, vận động đều, giữ nhóm bạn tâm giao và mỗi ngày nuôi dưỡng một niềm vui đọc sách, nghe sách sáng lòng.",
+          "orig": "Wherever we live, we can build our own little Okinawa: eat wholesomely, live unhurriedly, move gently each day, cherish close friendships, and nurture the daily joy of reading and listening to uplifting books."
+        }
+      ]
+    },
+    {
+      "id": "nha-gia-kim",
+      "title": "Nhà Giả Kim",
+      "originalTitle": "The Alchemist",
+      "author": "Paulo Coelho",
+      "year": 1988,
+      "category": "Trí sáng",
+      "readingMinutes": 5,
+      "coverGradient": "linear-gradient(135deg, #B45309 0%, #D97706 55%, #F59E0B 100%)",
+      "coverBadge": "Triết lý hành trình",
+      "tags": [
+        "Ước mơ",
+        "Trực giác",
+        "Hiện tại",
+        "Trưởng thành"
+      ],
+      "overview": "Kể câu chuyện giàu chất thơ về chàng chăn cừu Santiago đi từ đồng cỏ Tây Ban Nha qua sa mạc Ai Cập để tìm kho báu trong giấc mơ, Nhà Giả Kim là bản giao hưởng về lòng tin, sự dũng cảm và nghệ thuật lắng nghe tiếng nói chân thật bên trong trái tim. Cuốn sách dạy ta rằng kho báu quý giá nhất thường không chỉ ở đích đến mà nằm ngay trong sự trưởng thành trên suốt hành trình.",
+      "keyPoints": [
+        {
+          "title": "1. Khi bạn thật lòng khao khát điều thiện lành, cả vũ trụ sẽ hợp lực giúp bạn",
+          "detail": "Sự kiên trì và niềm tin trong sáng luôn mở ra những cơ duyên bất ngờ và những người thầy quý báu đúng lúc ta cần nhất."
+        },
+        {
+          "title": "2. Nỗi sợ thất bại thường cản trở ta nhiều hơn chính thất bại",
+          "detail": "Đừng để nỗi lo ngại khiến cuộc đời trở nên tẻ nhạt; ở bất kỳ độ tuổi nào, ta vẫn có thể bắt đầu một niềm đam mê mới lành mạnh và ý nghĩa."
+        },
+        {
+          "title": "3. Bí mật của hạnh phúc: ngắm nhìn thế giới nhưng đừng làm rơi hai giọt dầu",
+          "detail": "Biết mở lòng thưởng thức vẻ đẹp phong phú của cuộc sống, đồng thời luôn giữ gìn vẹn nguyên giá trị đạo đức và gia đình của mình."
+        },
+        {
+          "title": "4. Sống trọn vẹn trong giây phút hiện tại",
+          "detail": "Quá khứ đã qua, tương lai chưa tới; nếu ta tập trung hết tâm trí vào hiện tại, từng ngày trôi qua sẽ trở thành một ngày đáng sống."
+        },
+        {
+          "title": "5. Kho báu đích thực ở ngay nơi trái tim mình thuộc về",
+          "detail": "Đôi khi ta phải đi một vòng rộng lớn trải nghiệm thế gian để nhận ra bình yên và kho báu quý nhất luôn hiện hữu ngay tại mái ấm thân thương."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Khi bạn thực sự mong muốn một điều gì đó, cả vũ trụ sẽ hợp lại giúp bạn đạt được nó.",
+          "orig": "When you want something, all the universe conspires in helping you to achieve it."
+        },
+        {
+          "vi": "Bí mật của hạnh phúc là biết chiêm ngưỡng mọi kỳ quan của thế gian, nhưng không bao giờ quên hai giọt dầu trong chiếc thìa của mình.",
+          "orig": "The secret of happiness is to see all the marvels of the world, and never to forget the drops of oil on the spoon."
+        },
+        {
+          "vi": "Hãy lắng nghe trái tim mình. Nó biết mọi điều, bởi nó đến từ tâm hồn của thế giới.",
+          "orig": "Listen to your heart. It knows all things, because it came from the Soul of the World."
+        },
+        {
+          "vi": "Nếu bạn tập trung vào hiện tại, bạn sẽ làm cho nó tốt đẹp hơn; và khi hiện tại tốt đẹp, tương lai cũng sẽ tốt đẹp theo.",
+          "orig": "If you concentrate always on the present, you'll be a happy man."
+        }
+      ],
+      "applications": {
+        "than": "Mỗi tuần dành một buổi thay đổi không gian: đi dạo công viên mới, ngắm bình minh hoặc du lịch ngắn ngày cùng gia đình để làm mới năng lượng sống.",
+        "tam": "Tin vào trực giác lành mạnh của bản thân và giữ gìn hai giọt dầu quý nhất của đời người: sức khỏe thân thể và sự ấm áp gia đình.",
+        "tri": "Ghi lại những 'dấu hiệu đẹp' hay bài học nhỏ gặp được trong tuần để nuôi dưỡng đôi mắt tinh tế và tinh thần học hỏi suốt đời."
+      },
+      "paragraphs": [
+        {
+          "vi": "Nhà Giả Kim là một câu chuyện ngụ ngôn hiện đại dịu dàng như ánh nắng sa mạc buổi sớm. Chàng trai Santiago dám bước ra khỏi vùng an toàn quen thuộc để đi theo tiếng gọi của giấc mơ, dù trên đường đi gặp không ít lần bị lừa gạt, trắng tay và hoài nghi.",
+          "orig": "The Alchemist is a gentle modern fable glowing like morning sunlight over the desert. Young Santiago steps beyond his familiar comfort zone to follow his dream, facing setbacks, loss, and doubt along the way."
+        },
+        {
+          "vi": "Qua mỗi chặng dừng chân — từ ông vua già thông thái, chủ tiệm pha lê cần mẫn cho đến nhà giả kim uyên bác — Santiago học được rằng mỗi trải nghiệm dù ngọt ngào hay đắng cay đều là một viên gạch xây nên sự trưởng thành.",
+          "orig": "At every stop—from a wise old king and a diligent crystal merchant to the alchemist himself—Santiago learns that every experience, whether sweet or bitter, becomes a stepping stone of wisdom."
+        },
+        {
+          "vi": "Câu chuyện ngụ ngôn về 'hai giọt dầu trên chiếc thìa' trong sách đặc biệt sâu sắc: người khôn ngoan biết tận hưởng muôn vàn vẻ đẹp kỳ diệu của cuộc đời, nhưng không bao giờ mải mê chạy theo hào nhoáng bên ngoài mà đánh rơi bổn phận và những giá trị cốt lõi trong tim mình.",
+          "orig": "The parable of the two drops of oil on the spoon is especially illuminating: the wise person admires all the marvels of life without ever spilling the core values and responsibilities held in their hands."
+        },
+        {
+          "vi": "Và cái kết bất ngờ của tác phẩm khiến người đọc mỉm cười rưng rưng: kho báu Santiago cất công đi tìm suốt chặng đường vạn dặm lại nằm ngay dưới gốc cây sung cổ thụ nơi cậu bắt đầu. Hành trình đi xa ấy giúp cậu đủ trưởng thành để nhìn thấy và trân quý kho báu ngay bên cạnh mình.",
+          "orig": "And the book's gentle twist brings a warm smile: the treasure Santiago traveled across deserts to find lay right beneath the sycamore tree where his journey began. The long voyage gave him the maturity to recognize and cherish what was already home."
+        }
+      ]
+    },
+    {
+      "id": "quang-ganh-lo-di-va-vui-song",
+      "title": "Quẳng Gánh Lo Đi Và Vui Sống",
+      "originalTitle": "How to Stop Worrying and Start Living",
+      "author": "Dale Carnegie",
+      "year": 1948,
+      "category": "Tâm an",
+      "readingMinutes": 5,
+      "coverGradient": "linear-gradient(135deg, #065F46 0%, #047857 55%, #10B981 100%)",
+      "coverBadge": "Hóa giải lo âu",
+      "tags": [
+        "Vui sống",
+        "Giảm stress",
+        "Sống hôm nay",
+        "Lạc quan"
+      ],
+      "overview": "Nếu Đắc Nhân Tâm dạy ta sống hòa hợp với người khác, thì Quẳng Gánh Lo Đi Và Vui Sống giúp ta làm bạn với chính tâm trí mình. Dale Carnegie đưa ra những phương pháp thực tế, dễ áp dụng ngay lập tức để cắt đứt vòng xoáy lo âu, ngăn ngừa suy nhược tinh thần và tận hưởng trọn vẹn niềm vui trong 'những ngăn kín của ngày hôm nay'.",
+      "keyPoints": [
+        {
+          "title": "1. Sống trong ngăn kín của ngày hôm nay",
+          "detail": "Đóng kín cánh cửa hối tiếc quá khứ và lo sợ quá xa về tương lai. Ta chỉ cần làm thật tốt phần việc của mình trong ngày hôm nay."
+        },
+        {
+          "title": "2. Công thức 3 bước hóa giải nỗi lo tức thì",
+          "detail": "Bước 1: Hỏi điều tệ nhất có thể xảy ra là gì? Bước 2: Bình tĩnh chấp nhận nếu nó xảy ra. Bước 3: Tập trung toàn lực cải thiện tình hình từ điểm đó."
+        },
+        {
+          "title": "3. Lo âu kéo dài bào mòn sức khỏe thể chất",
+          "detail": "Căng thẳng mạn tính ảnh hưởng trực tiếp tới dạ dày, huyết áp và giấc ngủ. Người biết cách giữ lòng thanh thản sẽ bảo vệ được trái tim khỏe mạnh."
+        },
+        {
+          "title": "4. Giữ cho tâm trí bận rộn với những việc lành",
+          "detail": "Tâm trí con người khó có thể vừa lo âu vừa say mê một việc có ích. Đọc sách, làm vườn, tập thể dục hay giúp đỡ người khác là cách xua tan muộn phiền tự nhiên nhất."
+        },
+        {
+          "title": "5. Đừng bận lòng trước những chuyện vụn vặt và lời chê vô căn cứ",
+          "detail": "Cuộc đời quá ngắn để bận tâm chuyện nhỏ nhặt. Hãy đếm những điều may mắn đang có thay vì đếm những phiền muộn."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Hãy đóng kín cánh cửa quá khứ và tương lai lại; hãy sống trọn vẹn trong ngăn kín của ngày hôm nay.",
+          "orig": "Shut off the past and the future—live in day-tight compartments."
+        },
+        {
+          "vi": "Hãy nhớ rằng hôm nay chính là ngày mai mà hôm qua bạn từng lo lắng.",
+          "orig": "Remember, today is the tomorrow you worried about yesterday."
+        },
+        {
+          "vi": "Đừng cưa mùn cưa — chuyện gì đã qua hãy để nó yên nghỉ và hướng mắt về phía ánh sáng.",
+          "orig": "Don't saw sawdust—what is past is past; turn your gaze toward the light ahead."
+        },
+        {
+          "vi": "Mỗi khi cuộc đời trao cho bạn một quả chanh chua, hãy khéo léo pha thành một ly nước chanh mát lành.",
+          "orig": "When fate hands you a lemon, make a refreshing glass of lemonade."
+        }
+      ],
+      "applications": {
+        "than": "Nghỉ ngơi trước khi cơ thể kiệt sức; dành 15 phút thả lỏng toàn thân vào buổi trưa để hệ thần kinh được nạp lại sinh lực.",
+        "tam": "Khi thấy lòng bất an, viết nỗi lo ra giấy cùng 2 việc nhỏ có thể làm ngay để cải thiện, rồi gấp tờ giấy lại và đi pha một ấm trà ấm.",
+        "tri": "Đặt 'mức cắt lỗ cho nỗi lo': tự hỏi chuyện này có còn quan trọng sau 5 năm nữa không? Nếu không, đừng dành quá 5 phút để buồn bực vì nó."
+      },
+      "paragraphs": [
+        {
+          "vi": "Trên một chuyến tàu vượt đại dương, Bác sĩ nổi tiếng William Osler đã chia sẻ với Dale Carnegie bí quyết giữ tinh thần vững vàng suốt đời ông: hãy sống trong 'những ngăn kín của ngày hôm nay', giống như con tàu lớn có các khoang chống tràn nước để không bao giờ bị chìm giữa sóng gió.",
+          "orig": "Aboard an ocean liner, the renowned physician Sir William Osler shared his lifelong secret of serenity with Dale Carnegie: live in 'day-tight compartments,' like a great ship whose watertight bulkheads keep it afloat through any storm."
+        },
+        {
+          "vi": "Hầu hết những nỗi lo khiến ta mất ngủ đêm qua hóa ra lại chưa từng xảy ra, hoặc nếu có xảy ra cũng nhẹ nhàng hơn rất nhiều so với trí tưởng tượng bi quan. Quá khứ là mùn cưa đã rơi xuống đất — không ai có thể cưa lại mùn cưa nữa.",
+          "orig": "Most of the worries that kept us awake last night either never happened at all, or turned out far gentler than our anxious imagination. The past is sawdust already on the floor—no one can saw sawdust."
+        },
+        {
+          "vi": "Khi đối mặt với một khó khăn thực sự, công thức ba bước của Carnegie giống như một làn nước mát làm dịu đầu óc: nhìn thẳng vào kịch bản xấu nhất, bình tĩnh chấp nhận trong tâm, rồi dồn toàn bộ trí tuệ vào những hành động cụ thể để làm tình hình tốt hơn.",
+          "orig": "When facing a real challenge, Carnegie's three-step formula brings instant clarity: face the worst possible outcome honestly, calmly accept it in your heart, and then devote all your wisdom to improving upon it."
+        },
+        {
+          "vi": "Cuối cùng, phương thuốc kỳ diệu nhất chống lại nỗi buồn là quên bớt cái tôi để mang lại niềm vui cho người khác. Chỉ một lời hỏi thăm ấm áp, một nụ cười thiện lành hay một việc tử tế nhỏ bé cũng đủ biến một ngày bình thường trở thành ngày hạnh phúc trọn vẹn.",
+          "orig": "Ultimately, the finest remedy for gloom is forgetting oneself to bring joy to another. A warm greeting, a gentle smile, or a small act of kindness can turn any ordinary day into a deeply joyful one."
+        }
+      ]
+    },
+    {
+      "id": "dai-viet-su-ky-tinh-hoa",
+      "title": "Đại Việt Sử Ký — Tinh Hoa Trí Tuệ & Khí Phách Dân Tộc",
+      "originalTitle": "Essence of Vietnamese History & Heritage",
+      "author": "Tổng hợp Di sản Lịch sử Việt Nam",
+      "year": 2024,
+      "category": "Lịch sử & Kỹ năng sống",
+      "readingMinutes": 6,
+      "coverGradient": "linear-gradient(135deg, #7F1D1D 0%, #991B1B 55%, #B91C1C 100%)",
+      "coverBadge": "Di sản lịch sử",
+      "tags": [
+        "Hào khí Việt",
+        "Nhân nghĩa",
+        "Đoàn kết",
+        "Uống nước nhớ nguồn"
+      ],
+      "overview": "Gạn lọc những trang sử hào hùng nhất từ thời dựng nước đến các triều đại Lý – Trần – Lê và thời đại Hồ Chí Minh, tập chuyên đề tôn vinh ba giá trị trường tồn làm nên bản lĩnh Việt Nam: tư tưởng 'Lấy đại nghĩa thắng hung tàn', sức mạnh 'Khoan thư sức dân làm kế sâu rễ bền gốc' và tinh thần đồng lòng 'Diên Hồng' muôn người như một.",
+      "keyPoints": [
+        {
+          "title": "1. Khoan thư sức dân là kế sâu rễ bền gốc",
+          "detail": "Lời di huấn bất hủ của Hưng Đạo Đại Vương Trần Quốc Tuấn: đất nước hưng thịnh, gia đình vững bền luôn bắt đầu từ sự đồng lòng, thương yêu và chăm lo cho gốc rễ con người."
+        },
+        {
+          "title": "2. Lấy đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo",
+          "detail": "Bình Ngô Đại Cáo của Nguyễn Trãi kết tinh tầm vóc văn hiến và lòng nhân ái sâu sắc của dân tộc Việt Nam — chiến thắng không chỉ bằng sức mạnh mà bằng chính nghĩa."
+        },
+        {
+          "title": "3. Hội nghị Diên Hồng — Trí tuệ của sự lắng nghe bậc trưởng lão",
+          "detail": "Vua Trần triệu tập các bô lão khắp nước bàn việc quốc gia đại sự, khẳng định vai trò quý báu của kinh nghiệm, uy tín và tấm lòng của lớp người đi trước."
+        },
+        {
+          "title": "4. Truyền thống hiếu học và tôn sư trọng đạo",
+          "detail": "Từ Văn Miếu – Quốc Tử Giám đến tinh thần 'Hiền tài là nguyên khí của quốc gia', tri thức luôn là ngọn đuốc dẫn đường cho sự trường tồn của dân tộc."
+        },
+        {
+          "title": "5. Đạo lý Uống nước nhớ nguồn và tình nghĩa đồng đội",
+          "detail": "Trân trọng công ơn tiên tổ, giữ gìn tình đồng đội keo sơn và truyền lại những câu chuyện đẹp cho con cháu là cách giữ gìn hồn cốt gia đình Việt."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Khoan thư sức dân để làm kế sâu rễ bền gốc, đó là thượng sách giữ nước vậy.",
+          "orig": "Easing the people's burden to deepen the roots and strengthen the trunk is the highest art of safeguarding the nation."
+        },
+        {
+          "vi": "Đem đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo.",
+          "orig": "Use great righteousness to overcome cruelty; let boundless humanity replace tyranny."
+        },
+        {
+          "vi": "Hiền tài là nguyên khí của quốc gia; nguyên khí thịnh thì thế nước mạnh mà hưng thịnh.",
+          "orig": "Virtuous talent is the vital lifeblood of the nation; when it flourishes, the country grows strong and prosperous."
+        },
+        {
+          "vi": "Dân ta phải biết sử ta, cho tường gốc tích nước nhà Việt Nam.",
+          "orig": "Our people must know our own history, to cherish the noble roots of our homeland Vietnam."
+        }
+      ],
+      "applications": {
+        "than": "Giữ nếp sống rèn luyện kỷ luật, khỏe khoắn mỗi sáng như tinh thần chiến sĩ năm xưa để sống vui, sống khỏe, làm chỗ dựa tinh thần cho con cháu.",
+        "tam": "Trân trọng những buổi họp mặt đồng đội, bạn cũ và gia đình; kể lại những kỷ niệm hào hùng và nghĩa tình để sưởi ấm lòng nhau.",
+        "tri": "Ghi chép lại đôi dòng hồi ức gia đình, gia phả hoặc lời khuyên sống quý báu thành tài liệu nhỏ lưu truyền làm di sản tinh thần cho thế hệ sau."
+      },
+      "paragraphs": [
+        {
+          "vi": "Lịch sử bốn nghìn năm của dân tộc Việt Nam là một bản trường ca về ý chí tự cường và lòng nhân ái sâu sắc. Đi qua bao cuộc thử thách khốc liệt, điều giúp đất nước ta đứng vững và vươn lên không chỉ là tài thao lược, mà chính là chiều sâu văn hiến và tình nghĩa đồng bào.",
+          "orig": "Four thousand years of Vietnamese history form an epic of resilience and deep humanity. Through countless trials, what enabled the nation to endure and rise was not strategy alone, but cultural depth and kinship."
+        },
+        {
+          "vi": "Nhắc tới hào khí Đông A thời Trần, hậu thế mãi xúc động trước hình ảnh Hội nghị Diên Hồng năm 1284. Trước vận mệnh sơn hà, triều đình đã cung kính mời các vị bô lão từ khắp mọi miền về Kinh đô cùng bàn kế giữ nước, thể hiện lòng trân trọng sâu sắc đối với trí tuệ và uy tín của thế hệ cao niên.",
+          "orig": "Recalling the noble spirit of the Tran Dynasty, generations remain moved by the 1284 Dien Hong Conference, where elders from across the land were honored and consulted on the fate of the realm—a timeless tribute to the wisdom of senior generations."
+        },
+        {
+          "vi": "Trước lúc đi xa, Quốc công Tiết chế Trần Hưng Đạo đã để lại lời dặn ngàn vàng: 'Vua tôi đồng lòng, anh em hòa mục, cả nước góp sức' và 'Khoan thư sức dân để làm kế sâu rễ bền gốc'. Bài học ấy không chỉ đúng với việc nước, mà còn vẹn nguyên giá trị trong cách giữ gìn sự hòa thuận của mỗi mái ấm gia đình hôm nay.",
+          "orig": "Before his passing, Grand Commander Tran Hung Dao left immortal counsel: unity among leaders and people, harmony among siblings, and easing the people's burden to deepen the roots. That lesson holds true for both a nation and every loving household today."
+        },
+        {
+          "vi": "Đến thế kỷ 15, bản tuyên ngôn Bình Ngô Đại Cáo của danh nhân Nguyễn Trãi lại một lần nữa nâng tầm đạo lý Việt Nam lên đỉnh cao nhân văn: lấy đại nghĩa thắng hung tàn, lấy chí nhân thay cường bạo, mở đường hiếu sinh để giữ nền thái bình muôn thuở.",
+          "orig": "In the 15th century, Nguyen Trai's Great Proclamation of Peace elevated Vietnamese ethics to universal heights: overcoming cruelty with righteousness, replacing tyranny with compassion, and opening the path of enduring peace."
+        },
+        {
+          "vi": "Nghe lại những trang sử tinh hoa không chỉ để tự hào về tiền nhân, mà còn để tiếp thêm ngọn lửa ấm áp cho hiện tại — sống xứng đáng với truyền thống cha ông, yêu thương gia đình, quý trọng bằng hữu và truyền lại khí phách nhân hậu cho muôn đời con cháu.",
+          "orig": "Listening anew to these timeless pages of history does more than inspire pride in our ancestors—it kindles warmth for the present: living worthy of our heritage, cherishing family and comrades, and passing a compassionate spirit to generations yet to come."
+        }
+      ]
+    },
+    {
+      "id": "thoi-quen-nguyen-tu",
+      "title": "Thói Quen Nguyên Tử",
+      "originalTitle": "Atomic Habits",
+      "author": "James Clear",
+      "year": 2018,
+      "category": "Trí sáng",
+      "readingMinutes": 5,
+      "coverGradient": "linear-gradient(135deg, #0C4A6E 0%, #0369A1 55%, #0284C7 100%)",
+      "coverBadge": "Thay đổi từng bước nhỏ",
+      "tags": [
+        "Thói quen tốt",
+        "Cải thiện 1%",
+        "Kiên trì",
+        "Kỷ luật nhẹ nhàng"
+      ],
+      "overview": "James Clear chứng minh rằng những thay đổi lớn lao trong sức khỏe và cuộc sống không đến từ sự nỗ lực đột ngột nhất thời, mà từ sức mạnh cộng dồn của những thói quen rất nhỏ bé — chỉ cần tốt hơn 1% mỗi ngày. Với 4 quy luật đơn giản, bất kỳ ai ở độ tuổi nào cũng có thể dễ dàng xây dựng thói quen đi bộ, đọc sách, uống đủ nước và bỏ dần thói quen có hại một cách nhẹ nhàng, bền bỉ.",
+      "keyPoints": [
+        {
+          "title": "1. Sức mạnh lãi kép của 1% mỗi ngày",
+          "detail": "Tốt hơn chỉ 1% mỗi ngày nghe có vẻ rất nhỏ, nhưng sau một năm bền bỉ, bạn sẽ khỏe mạnh và tiến bộ vượt bậc so với điểm xuất phát."
+        },
+        {
+          "title": "2. Tập trung vào hệ thống thói quen thay vì chỉ đặt mục tiêu xa vời",
+          "detail": "Mục tiêu giúp xác định phương hướng, nhưng chính những thói quen nhỏ hằng ngày mới thực sự đưa ta đến đích."
+        },
+        {
+          "title": "3. Bốn quy luật vàng tạo thói quen tốt",
+          "detail": "Làm cho nó Rõ ràng (đặt sẵn đôi giày đi bộ cạnh cửa), Hấp dẫn (vừa đi bộ vừa nghe sách hay), Dễ dàng (bắt đầu chỉ 5–10 phút), và Thỏa mãn (tự thưởng cảm giác vui khi hoàn thành)."
+        },
+        {
+          "title": "4. Quy tắc 2 phút để vượt qua sự ngại bắt đầu",
+          "detail": "Muốn đọc sách mỗi ngày? Chỉ cần đặt mục tiêu 'nghe 1 trang sách trong 2 phút'. Khi đã bắt đầu rồi, đà tự nhiên sẽ giúp bạn tiếp tục thật nhẹ nhàng."
+        },
+        {
+          "title": "5. Nguyên tắc 'Không bao giờ bỏ lỡ hai ngày liên tiếp'",
+          "detail": "Nếu hôm nay bận việc hay mệt mà lỡ buổi tập, đừng tự trách mình — chỉ cần quay lại nhịp điệu nhẹ nhàng vào ngay ngày hôm sau."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Thói quen là lãi suất kép của sự phát triển bản thân.",
+          "orig": "Habits are the compound interest of self-improvement."
+        },
+        {
+          "vi": "Bạn không vươn tới tầm cao của mục tiêu mình đặt ra; bạn rơi xuống mức độ của hệ thống thói quen bạn xây dựng.",
+          "orig": "You do not rise to the level of your goals. You fall to the level of your systems."
+        },
+        {
+          "vi": "Mỗi hành động nhỏ bạn làm hôm nay là một lá phiếu bầu cho con người bạn muốn trở thành.",
+          "orig": "Every action you take is a vote for the type of person you wish to become."
+        },
+        {
+          "vi": "Đừng bao giờ bỏ lỡ hai lần liên tiếp — quay lại quỹ đạo nhanh chóng quan trọng hơn sự hoàn hảo.",
+          "orig": "Never miss twice—getting back on track quickly matters far more than perfection."
+        }
+      ],
+      "applications": {
+        "than": "Thiết kế môi trường thuận lợi: đặt sẵn bình nước ấm trên bàn, để giày đi bộ ở lối ra vào và xếp thuốc/vitamin theo hộp ngày gọn gàng để không bao giờ quên.",
+        "tam": "Ghép thói quen tốt với niềm vui: mỗi khi đi bộ buổi sáng hoặc pha trà buổi chiều, mở ứng dụng nghe 10 phút sách tinh hoa.",
+        "tri": "Đánh dấu tích vào lịch bàn mỗi ngày bạn hoàn thành chuỗi thói quen khỏe mạnh — nhìn thấy chuỗi ngày đều đặn mang lại niềm tự hào rất dịu dàng."
+      },
+      "paragraphs": [
+        {
+          "vi": "Nhiều người trong chúng ta từng hạ quyết tâm rất lớn vào đầu năm mới như tập thể dục một tiếng mỗi ngày hay đọc hàng chục cuốn sách, nhưng chỉ sau vài tuần lại nản lòng bỏ dở. James Clear chỉ ra rằng vấn đề không nằm ở ý chí yếu kém, mà ở chỗ ta đặt bước khởi đầu quá nặng nề.",
+          "orig": "Many of us have made grand resolutions to exercise an hour daily or read dozens of books, only to lose steam within weeks. James Clear reveals the issue is not weak willpower, but starting with steps that are too heavy."
+        },
+        {
+          "vi": "Giống như từng nguyên tử nhỏ bé kết hợp tạo nên cả thế giới vật chất, những thói quen nhỏ xíu lặp lại đều đặn mỗi ngày tạo ra sự biến đổi kỳ diệu. Uống thêm một cốc nước ấm, đi bộ mười lăm phút sau bữa sáng, nghe năm phút sách hay trước khi ngủ — sau một năm, sức khỏe và tinh thần của bạn sẽ hoàn toàn khác biệt.",
+          "orig": "Just as tiny atoms combine to form the entire physical world, small habits repeated daily create remarkable transformation. One extra glass of warm water, a fifteen-minute morning walk, five minutes of an uplifting book before bed—within a year, your health and spirit flourish."
+        },
+        {
+          "vi": "Môi trường xung quanh có sức mạnh âm thầm hơn ta nghĩ. Thay vì gồng mình chống lại sự lười biếng, hãy sắp xếp không gian sống thật khéo: đặt cuốn sách hoặc biểu tượng ứng dụng Sách Tinh Hoa ngay màn hình chính điện thoại, để hoa quả tươi ở nơi dễ thấy thay vì bánh kẹo ngọt.",
+          "orig": "Our surroundings exert a quiet power greater than willpower alone. Instead of fighting inertia, design your space gently: place the Essence Books icon right on your phone's home screen, and keep fresh fruit in plain sight rather than sugary snacks."
+        },
+        {
+          "vi": "Hãy nhớ quy tắc đầy bao dung của tác giả: không ai hoàn hảo mãi được, nhưng đừng bao giờ bỏ lỡ hai ngày liên tiếp. Sự kiên trì dịu dàng, bền bỉ từng ngày nhỏ bé chính là bí quyết để tuổi trung niên và cao niên luôn dẻo dai, minh mẫn và đầy cảm hứng.",
+          "orig": "Remember the author's kindest rule: no one is perfect forever, just never miss twice in a row. Gentle, steady consistency day by day is the true secret to staying vibrant, lucid, and inspired throughout life."
+        }
+      ]
+    },
+    {
+      "id": "bi-mat-suc-khoe-than-tam-tri",
+      "title": "Dưỡng Sinh Chủ Động — Cẩm Nang Thân Khỏe, Tâm An, Trí Sáng",
+      "originalTitle": "Active Longevity: Body, Mind, and Spirit Guide",
+      "author": "Tuyển tập Y học Thường thức — Dr Xuân Hạnh",
+      "year": 2026,
+      "category": "Sức khỏe chủ động",
+      "readingMinutes": 6,
+      "coverGradient": "linear-gradient(135deg, #78350F 0%, #92400E 55%, #B45309 100%)",
+      "coverBadge": "Tuyển tập Dr Xuân Hạnh",
+      "tags": [
+        "Dưỡng sinh",
+        "Tim mạch",
+        "Huyết áp",
+        "Thân - Tâm - Trí"
+      ],
+      "overview": "Tuyển tập những nguyên tắc y học thường thức dễ hiểu, thiết thực nhất dành riêng cho tuổi trung niên và cao niên (40–80 tuổi). Kết hợp tinh hoa y học hiện đại chứng cứ với nghệ thuật dưỡng sinh phương Đông, cuốn cẩm nang ngắn gọn giúp mỗi người chủ động chăm sóc tim mạch, xương khớp, giấc ngủ và tinh thần lạc quan ngay tại nhà.",
+      "keyPoints": [
+        {
+          "title": "1. Năm chỉ số vàng cần theo dõi định kỳ",
+          "detail": "Huyết áp, đường huyết lúc đói & HbA1c, mỡ máu (LDL/HDL), chỉ số cân nặng vòng bụng và chất lượng giấc ngủ là 5 người gác cổng quan trọng nhất của sức khỏe."
+        },
+        {
+          "title": "2. Vận động '3 đều' bảo vệ tim mạch và xương khớp",
+          "detail": "Đều đặn 30 phút mỗi ngày (đi bộ nhanh vừa, đạp xe chậm, thái cực quyền), kết hợp 2 buổi tập sức mạnh cơ nhẹ nhàng mỗi tuần giúp phòng ngừa loãng xương và té ngã."
+        },
+        {
+          "title": "3. Bữa ăn cầu vồng ít muối, giàu đạm lành",
+          "detail": "Giảm lượng muối dưới 5g/ngày để êm mạch máu; đảm bảo đủ đạm dễ tiêu (cá, đậu phụ, trứng, sữa hạt) để duy trì khối cơ săn chắc ở tuổi lớn."
+        },
+        {
+          "title": "4. Giữ ấm cổ – chân và uống nước rải đều cả ngày",
+          "detail": "Không đợi khát mới uống nước; giữ ấm cơ thể khi chuyển mùa và tránh đứng bật dậy quá nhanh lúc mới thức dậy buổi sáng để ngừa tụt huyết áp tư thế."
+        },
+        {
+          "title": "5. Nuôi dưỡng trí nhớ bằng đọc sách, nghe sách và giao lưu bạn bè",
+          "detail": "Bộ não càng được kích thích nhẹ nhàng bằng tri thức mới và những cuộc trò chuyện vui vẻ thì các liên kết thần kinh càng bền vững, minh mẫn dài lâu."
+        },
+        {
+          "title": "6. Tuân thủ điều trị khoa học, không tự ý bỏ thuốc nền",
+          "detail": "Với các bệnh lý tăng huyết áp, đái tháo đường hay tim mạch, dùng thuốc đúng giờ theo chỉ định bác sĩ kết hợp lối sống lành mạnh là lá chắn an toàn nhất."
+        }
+      ],
+      "quotes": [
+        {
+          "vi": "Phòng bệnh một phân bằng chữa bệnh mười phần; người bác sĩ tận tâm nhất chính là ý thức chăm sóc mỗi ngày của bản thân mình.",
+          "orig": "An ounce of prevention is worth a pound of cure; our daily mindful care is our finest physician."
+        },
+        {
+          "vi": "Thân vận động thì khí huyết lưu thông; Tâm an hòa thì trăm bệnh tiêu tan; Trí học hỏi thì tuổi xuân còn mãi.",
+          "orig": "When the body moves, circulation flows; when the heart is serene, ailments ease; when the mind keeps learning, youth endures."
+        },
+        {
+          "vi": "Mỗi bước đi bộ nhẹ nhàng buổi sáng là một món quà quý giá bạn gửi tặng trái tim mình.",
+          "orig": "Every gentle morning walk is a priceless gift you offer to your own heart."
+        },
+        {
+          "vi": "Chia sẻ một cuốn sách hay cho bạn bè cũng là trao đi một hạt giống sức khỏe và niềm vui.",
+          "orig": "Sharing a good book with friends is planting a seed of health and joy."
+        }
+      ],
+      "applications": {
+        "than": "Thực hành 'Quy tắc 3 phút buổi sáng': tỉnh giấc nằm yên 1 phút hít thở, ngồi dậy trên giường 1 phút cử động cổ tay cổ chân, rồi mới thong thả đứng lên đi lại.",
+        "tam": "Gọi điện hoặc nhắn tin thăm hỏi một người bạn, người đồng đội mỗi tuần; chia sẻ đường link ứng dụng sách tinh hoa để cùng nhau nghe và đàm đạo.",
+        "tri": "Mỗi ngày nghe ít nhất một chương sách hoặc một bản tóm tắt tinh hoa, lưu lại 1 câu tâm đắc vào Sổ Tay để chiêm nghiệm."
+      },
+      "paragraphs": [
+        {
+          "vi": "Kính chào quý bằng hữu và những người yêu quý tri thức! Ở chặng đường đẹp nhất của sự chín chắn từ tuổi bốn mươi đến tám mươi, tài sản quý giá hơn mọi châu báu chính là một thân thể dẻo dai, một trái tim bình an và một trí tuệ luôn sáng trong, vui sống.",
+          "orig": "Warm greetings to dear friends and lovers of wisdom! Along the rich years from forty to eighty, our greatest treasure beyond all material wealth is a resilient body, a serene heart, and a lucid, joyful mind."
+        },
+        {
+          "vi": "Y học hiện đại và nghệ thuật dưỡng sinh cổ truyền gặp nhau ở một điểm cốt lõi: sức khỏe không phải là trạng thái thụ động chờ đợi, mà là kết quả của những lựa chọn nhẹ nhàng nhưng đúng đắn lặp đi lặp lại mỗi ngày.",
+          "orig": "Modern evidence-based medicine and traditional wellness meet at one core truth: health is not passive luck, but the fruit of gentle, wise daily choices repeated consistently."
+        },
+        {
+          "vi": "Về Thân, hãy nhớ nguyên tắc vận động vừa sức và đều đặn. Không cần chạy quá nhanh hay tập quá nặng; chỉ cần duy trì ba mươi phút đi bộ thư thái, tập hít thở sâu mở rộng lồng ngực và bổ sung đủ rau xanh, cá, đậu hạt cùng nước ấm mỗi ngày, hệ tim mạch và xương khớp sẽ biết ơn bạn suốt nhiều thập kỷ.",
+          "orig": "For the Body, embrace moderate, steady movement. There is no need for exhausting workouts; thirty minutes of brisk walking, deep breathing, colorful vegetables, wholesome protein, and warm hydration each day will keep your heart and joints grateful for decades."
+        },
+        {
+          "vi": "Về Tâm, hãy giữ cho ngôi nhà nội tâm luôn ấm áp và gọn gàng. Bớt giận hờn, bớt lo xa, học cách tha thứ nhanh và mỉm cười nhiều hơn. Một giấc ngủ sâu mỗi đêm kết hợp với tình thân gia đình và những người bạn đồng hành là liều thuốc dưỡng tâm tuyệt diệu nhất.",
+          "orig": "For the Heart, keep your inner home warm and uncluttered. Let go of lingering resentment and needless worry, forgive swiftly, and smile often. Deep nightly rest, family warmth, and kindred friendships are the finest medicine for the spirit."
+        },
+        {
+          "vi": "Về Trí, bộ não con người có khả năng học hỏi và kết nối kỳ diệu ở mọi lứa tuổi. Việc đọc và nghe sách tinh hoa mỗi ngày giống như những buổi tập thể dục êm ái cho trí óc, giúp trí nhớ sắc bén, tâm hồn trẻ trung và luôn có những câu chuyện đẹp để chia sẻ cùng bạn bè, con cháu.",
+          "orig": "For the Mind, the human brain retains an extraordinary capacity to learn and grow at every age. Reading and listening to timeless books each day is gentle exercise for the intellect, keeping memory sharp, spirits youthful, and conversations rich with wisdom."
+        },
+        {
+          "vi": "Chúc bác, gia đình cùng toàn thể bạn bè luôn Thân khỏe – Tâm an – Trí sáng, mỗi ngày trôi qua đều tràn đầy niềm vui và những trang sách hay đồng hành!",
+          "orig": "Wishing you, your family, and all dear friends vibrant health, a peaceful heart, and an illuminated mind, with uplifting books brightening every single day!"
+        }
+      ]
+    }
+  ]
+}

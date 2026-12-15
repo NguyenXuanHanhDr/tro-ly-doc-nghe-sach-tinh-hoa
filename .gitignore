@@ -1,0 +1,7 @@
+# Bản sao lưu cục bộ & tệp tạm
+_backups/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+test_artifacts/
