@@ -1679,6 +1679,20 @@ button {
   filter: brightness(1.06);
 }
 
+.player-btn-test {
+  min-height: 38px;
+  padding: 5px 12px;
+  font-size: 0.84rem;
+  background: var(--accent-jade-bg);
+  border-color: var(--accent-jade);
+  color: var(--accent-jade);
+}
+
+.player-btn-test:hover {
+  background: var(--accent-jade);
+  color: #FFFFFF;
+}
+
 .player-settings-group {
   display: flex;
   flex-wrap: wrap;
