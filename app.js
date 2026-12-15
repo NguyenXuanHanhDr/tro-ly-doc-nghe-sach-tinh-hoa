@@ -403,9 +403,8 @@
             <h3 class="shelf-title">${escapeHtml(book.title)}</h3>
             <p class="shelf-author">${escapeHtml(book.author || 'Nhiều tác giả')}</p>
             <div class="shelf-meta-row">
-              <span>${escapeHtml(book.category || 'Sách hay')}</span>
-              <span>•</span>
-              <span>⏱️ ~${book.readingMinutes || 5}p</span>
+              <span class="shelf-meta-pill">${escapeHtml(book.category || 'Sách hay')}</span>
+              <span class="shelf-meta-pill">⏱️ ~${book.readingMinutes || 5}p</span>
               ${state.libraryMode === 'saved' ? `<button type="button" class="shelf-delete-btn" data-delete-saved="${escapeHtml(book.id)}" title="Xóa sách đã lưu">🗑️</button>` : ''}
             </div>
           </div>
@@ -714,7 +713,8 @@
     const displayVoices = viVoices.length ? [...viVoices, ...sorted.filter((v) => !viVoices.includes(v)).slice(0, 6)] : sorted.slice(0, 12);
 
     select.innerHTML = displayVoices.map((v) => {
-      const label = `${v.name} (${v.lang})`;
+      const shortName = v.name.replace(/^Microsoft\s+/i, '').replace(/\s*-\s*.*$/, '').slice(0, 24);
+      const label = `${shortName} (${v.lang})`;
       return `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(label)}</option>`;
     }).join('');
 
@@ -1374,22 +1374,31 @@
         };
       });
 
-    // Tier 3: Memorable Quotes
+    // Tier 3: Memorable Quotes (match each quote cleanly to its corresponding original sentence, avoiding repeats)
     const quoteCandidates = allSentences
       .filter((s) => s.length >= 40 && s.length <= 210)
       .slice(0, 20);
     const quotes = [];
+    const usedOrig = new Set();
     const step = Math.max(1, Math.floor(quoteCandidates.length / 4));
     for (let i = 0; i < quoteCandidates.length && quotes.length < 4; i += step) {
       const qVi = quoteCandidates[i];
-      const matchingPara = paragraphs.find((p) => p.vi.includes(qVi.slice(0, 35)));
-      quotes.push({
-        vi: qVi,
-        orig: matchingPara && matchingPara.orig ? matchingPara.orig.slice(0, 220) : ''
-      });
+      let matchedOrig = '';
+      const matchingPara = paragraphs.find((p) => p.vi.includes(qVi.slice(0, 32)));
+      if (matchingPara && matchingPara.orig) {
+        const viSents = (matchingPara.vi.match(/[^.!?。！？]+[.!?。！？]*/g) || [matchingPara.vi]).map((s) => s.trim());
+        const origSents = (matchingPara.orig.match(/[^.!?。！？]+[.!?。！？]*/g) || [matchingPara.orig]).map((s) => s.trim());
+        const relIdx = viSents.findIndex((s) => s.includes(qVi.slice(0, 28)));
+        const candidateOrig = (relIdx >= 0 && origSents[relIdx]) ? origSents[relIdx] : (origSents[quotes.length] || '');
+        if (candidateOrig && !usedOrig.has(candidateOrig)) {
+          usedOrig.add(candidateOrig);
+          matchedOrig = candidateOrig.slice(0, 220);
+        }
+      }
+      quotes.push({ vi: qVi, orig: matchedOrig });
     }
     if (!quotes.length && paragraphs[0]) {
-      quotes.push({ vi: paragraphs[0].vi.slice(0, 200), orig: paragraphs[0].orig || '' });
+      quotes.push({ vi: paragraphs[0].vi.slice(0, 200), orig: '' });
     }
 
     // Tier 4: Applications Thân - Tâm - Trí
@@ -1770,12 +1779,13 @@
             .replace(/^Published Time:.*$/gm, '')
             .replace(/^Markdown Content:.*$/gm, '')
             .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
-            .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+            .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
             .replace(/^#+\s*/gm, '')
             .replace(/[*_`>#]/g, '')
             .replace(/\n{3,}/g, '\n\n')
             .trim();
-          if (cleaned.length > 150) extractedText = cleaned;
+          const isBotGate = /(human verification|verify you are human|just a moment\.\.\.|checking your browser|access denied|enable javascript and cookies)/i.test(cleaned.slice(0, 600));
+          if (cleaned.length > 150 && !isBotGate) extractedText = cleaned;
         }
       } catch {
         // Fallback below

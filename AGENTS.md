@@ -47,6 +47,7 @@ E:\DuAn_GitHub\tro-ly-sach-tinh-hoa-dr-xuan-hanh\
 2. **Động cơ Giọng đọc Đa Tầng (2-Layer TTS)**:
    - **Tầng 1**: Tự động xếp hạng và chọn giọng tiếng Việt tự nhiên nhất trên thiết bị (`HoaiMy`, `NamMinh`, `Google Tiếng Việt`, `Linh`, `vi-VN`).
    - **Tầng 2 (Dự phòng tự động)**: Khi thiết bị chưa cài gói giọng tiếng Việt hoặc `speechSynthesis` không phát sau `1.8s`, hệ thống tự động chuyển mượt sang luồng âm thanh TTS tiếng Việt công khai (`translate_tts` client `tw-ob`, phát qua `<audio>` hỗ trợ chỉnh tốc độ `0.8x–1.5x`) và có thêm chế độ **Karaoke Visual Pacer** nếu hoàn toàn ngoại tuyến.
+   - *Bài học bắt buộc*: Cần khai báo `<meta name="referrer" content="no-referrer">` trong `index.html` để trình duyệt không gửi `Referer` khiến `translate_tts` trả về `HTTP 404 / ERR_BLOCKED_BY_ORB`; khi bỏ `Referer`, luồng âm thanh trả về chuẩn `HTTP 200 audio/mpeg`.
 3. **Media Session API trên màn hình khóa**: Phát kèm một tệp WAV im lặng siêu nhỏ tạo trong bộ nhớ (`loop`, `volume = 0.01`) song song khi TTS chạy để iPhone/Android hiển thị tên sách, tác giả, biểu tượng Dr Xuân Hạnh và nhận phím Phát/Tạm dừng từ tai nghe Bluetooth.
 
 ### C. Xử lý OCR Tiếng Việt, Font Chữ & Tối ưu Mạng 4G

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sach-tinh-hoa-drxh-v2026.12.15';
+const CACHE_NAME = 'sach-tinh-hoa-drxh-v2026.12.15b';
 const CORE_ASSETS = [
   './',
   './index.html',

@@ -187,23 +187,23 @@ button {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding-top: 12px;
-  padding-bottom: 12px;
+  gap: 10px;
+  padding-top: 9px;
+  padding-bottom: 9px;
 }
 
 .brand-block {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   min-width: 0;
 }
 
 .brand-emblem {
   flex-shrink: 0;
-  width: 46px;
-  height: 46px;
-  border-radius: 12px;
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
   overflow: hidden;
   box-shadow: var(--shadow-sm);
 }
@@ -211,33 +211,33 @@ button {
 .brand-title {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: clamp(1.12rem, 2.2vw, 1.46rem);
+  font-size: clamp(1.06rem, 1.7vw, 1.24rem);
   font-weight: 800;
   letter-spacing: -0.01em;
-  line-height: 1.25;
+  line-height: 1.22;
   color: var(--brand-ink);
   text-wrap: balance;
 }
 
 .brand-subtitle {
-  margin: 3px 0 0;
+  margin: 2px 0 0;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
-  font-size: 0.88rem;
+  gap: 5px;
+  font-size: 0.8rem;
   color: var(--text-secondary);
 }
 
 .signature-pill {
   display: inline-flex;
   align-items: center;
-  padding: 2px 9px;
+  padding: 1px 8px;
   border-radius: 999px;
   background: var(--brand-soft);
   color: var(--brand-ink);
   font-weight: 700;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
 }
 
 .dot-sep {
@@ -248,14 +248,14 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
 }
 
 .control-group {
   display: inline-flex;
   background: var(--bg-soft);
-  padding: 3px;
-  border-radius: 12px;
+  padding: 2px;
+  border-radius: 10px;
   border: 1px solid var(--border-subtle);
   gap: 2px;
 }
@@ -263,12 +263,12 @@ button {
 .chip-btn {
   border: none;
   background: transparent;
-  padding: 6px 10px;
-  border-radius: 9px;
-  font-size: 0.86rem;
+  padding: 5px 8px;
+  border-radius: 8px;
+  font-size: 0.82rem;
   font-weight: 600;
   color: var(--text-secondary);
-  min-height: 36px;
+  min-height: 32px;
   transition: all 0.18s ease;
 }
 
@@ -285,13 +285,13 @@ button {
 .action-pill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  min-height: 40px;
-  padding: 8px 14px;
-  border-radius: 12px;
+  gap: 5px;
+  min-height: 36px;
+  padding: 6px 11px;
+  border-radius: 10px;
   border: 1px solid var(--border-subtle);
   background: var(--bg-soft);
-  font-size: 0.9rem;
+  font-size: 0.84rem;
   font-weight: 700;
   color: var(--text-primary);
   transition: transform 0.12s ease, background 0.18s ease;
@@ -356,8 +356,8 @@ button {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 20px 24px;
+  gap: 12px;
+  padding: 14px 20px;
   border-radius: var(--radius-lg);
   background: linear-gradient(135deg, var(--brand-soft) 0%, var(--bg-surface) 100%);
   border: 1px solid var(--border-subtle);
@@ -1024,10 +1024,19 @@ button {
 .shelf-meta-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 4px 8px;
   align-items: center;
   font-size: 0.78rem;
   color: var(--text-muted);
+}
+
+.shelf-meta-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  white-space: nowrap;
 }
 
 .shelf-play-chip {
@@ -1681,20 +1690,26 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 5px 10px;
+  padding: 4px 10px;
+  min-height: 38px;
   border-radius: 11px;
   background: var(--bg-soft);
   border: 1px solid var(--border-subtle);
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .setting-pill select {
   border: none;
   background: transparent;
   font-weight: 700;
-  font-size: 0.86rem;
-  max-width: 175px;
+  font-size: 0.84rem;
+  max-width: 155px;
+  height: 28px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   cursor: pointer;
 }
 

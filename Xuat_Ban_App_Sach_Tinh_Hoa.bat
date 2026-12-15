@@ -40,7 +40,7 @@ if not exist ".git" (
   git checkout -B main
 )
 
-git add index.html styles.css app.js books-library.json manifest.json sw.js .nojekyll .gitignore assets/ Xuat_Ban_App_Sach_Tinh_Hoa.bat AGENTS.md
+git add index.html styles.css app.js books-library.json manifest.json sw.js .nojekyll .gitignore assets/ Xuat_Ban_App_Sach_Tinh_Hoa.bat 1214_Sach_Tinh_Hoa_V01_Verify.py AGENTS.md
 git diff --cached --quiet
 if errorlevel 1 (
   git commit -m "Cap nhat Tro Ly Dich va Nghe Sach Tinh Hoa - Dr Xuan Hanh"
