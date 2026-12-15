@@ -1,9 +1,9 @@
-const CACHE_NAME = 'sach-tinh-hoa-drxh-v2026.12.15d';
+const CACHE_NAME = 'sach-tinh-hoa-drxh-v2026.12.15e';
 const CORE_ASSETS = [
   './',
   './index.html',
-  './styles.css?v=20261215d',
-  './app.js?v=20261215d',
+  './styles.css?v=20261215e',
+  './app.js?v=20261215e',
   './books-library.json',
   './manifest.json',
   './assets/icon.svg',

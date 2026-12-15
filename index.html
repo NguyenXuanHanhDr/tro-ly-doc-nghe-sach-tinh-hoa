@@ -17,7 +17,7 @@
   <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
   <link rel="apple-touch-icon" href="./assets/icon-192.png">
-  <link rel="stylesheet" href="./styles.css?v=20261215d">
+  <link rel="stylesheet" href="./styles.css?v=20261215e">
 </head>
 <body>
   <!-- Sticky Top Header -->
@@ -33,6 +33,7 @@
             <span class="signature-pill">Dr Xuân Hạnh</span>
             <span class="dot-sep" aria-hidden="true">•</span>
             <span>Thân – Tâm – Trí &amp; Y học thường thức</span>
+            <span class="version-pill" id="appVersionBadge">v2.2</span>
           </p>
         </div>
       </div>
@@ -422,11 +423,13 @@
             </select>
           </label>
 
-          <button type="button" id="testSpeakerBtn" class="player-btn player-btn-test" title="Nghe thử một câu ngắn để kiểm tra loa">🔊 Thử loa</button>
+          <button type="button" id="testSpeakerBtn" class="player-btn player-btn-test" title="Phát chuông nhẹ và đọc thử câu tiếng Việt để kiểm tra loa">🔊 Thử loa</button>
 
           <span id="sleepCountdownBadge" class="sleep-badge hidden" aria-live="polite"></span>
         </div>
       </div>
+      <!-- Compact live audio diagnostic strip (shows real playback progress or exact error if blocked) -->
+      <div id="audioDiagStrip" class="audio-diag-strip hidden" aria-live="polite"></div>
     </div>
     <!-- Persistent unlocked HTML5 Audio element for reliable MP3 Vietnamese speech & Lock-Screen Media Session -->
     <audio id="ttsAudioEl" preload="auto" playsinline></audio>
@@ -473,6 +476,6 @@
   <!-- Toast Notification -->
   <div id="toastEl" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=20261215d" defer></script>
+  <script src="./app.js?v=20261215e" defer></script>
 </body>
 </html>

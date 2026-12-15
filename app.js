@@ -698,6 +698,46 @@
     return score;
   }
 
+  function setAudioDiag(msg, isWarn = false) {
+    const el = $('audioDiagStrip');
+    if (!el) return;
+    if (!msg) {
+      el.classList.add('hidden');
+      el.textContent = '';
+      return;
+    }
+    el.classList.remove('hidden');
+    el.classList.toggle('is-warn', isWarn);
+    el.textContent = msg;
+  }
+
+  function playGentleTestChime() {
+    try {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return false;
+      const ctx = new AudioCtx();
+      if (ctx.state === 'suspended') ctx.resume();
+      const now = ctx.currentTime;
+      [523.25, 659.25].forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now + i * 0.14);
+        gain.gain.setValueAtTime(0.001, now + i * 0.14);
+        gain.gain.exponentialRampToValueAtTime(0.22, now + i * 0.14 + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.14 + 0.28);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + i * 0.14);
+        osc.stop(now + i * 0.14 + 0.3);
+      });
+      setTimeout(() => { try { ctx.close(); } catch {} }, 800);
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
   function populateVoices() {
     const select = $('voiceSelect');
     const savedURI = localStorage.getItem(STORAGE_KEYS.voiceURI) || '';
@@ -708,15 +748,14 @@
       .sort((a, b) => rankVietnameseVoice(b) - rankVietnameseVoice(a));
     state.voices = viVoices;
 
-    const options = [
-      { value: '__online_vi__', label: '🇻🇳 Nữ Tiếng Việt (Online rõ nét)' },
-      { value: '__online_vi_alt__', label: '🇻🇳 Nữ Tiếng Việt (Kênh dự phòng)' }
-    ];
-
+    const options = [];
+    // If browser has high-quality native Vietnamese voices (Edge HoaiMy/NamMinh, iPhone Linh, Android Google Tiếng Việt), put best one alongside cookie-free Online MP3
     viVoices.forEach((v) => {
       const shortName = v.name.replace(/^Microsoft\s+/i, '').replace(/\s*-\s*.*$/, '').slice(0, 22);
-      options.push({ value: v.voiceURI, label: `🗣️ ${shortName} (Máy)` });
+      options.push({ value: v.voiceURI, label: `🗣️ ${shortName} (Tiếng Việt)` });
     });
+    options.push({ value: '__online_vi__', label: '🇻🇳 Nữ Tiếng Việt (Online MP3)' });
+    options.push({ value: '__online_vi_alt__', label: '🇻🇳 Nữ Tiếng Việt (Kênh 2)' });
 
     select.innerHTML = options
       .map((o) => `<option value="${escapeHtml(o.value)}">${escapeHtml(o.label)}</option>`)
@@ -725,8 +764,12 @@
     if (savedURI && options.some((o) => o.value === savedURI)) {
       state.selectedVoiceURI = savedURI;
       select.value = savedURI;
+    } else if (viVoices.length && viVoices[0].name && /hoaimy|namminh|linh|google/i.test(viVoices[0].name)) {
+      // Natural native Vietnamese voice available (Edge / iPhone / Android)
+      state.selectedVoiceURI = viVoices[0].voiceURI;
+      select.value = viVoices[0].voiceURI;
     } else {
-      // Always default to verified Online Vietnamese MP3 so EVERY Windows/iOS/Android browser speaks clearly right away
+      // Cookie-free Online Vietnamese MP3 works on every Windows Chrome / Firefox without Vietnamese OS voice pack
       state.selectedVoiceURI = '__online_vi__';
       select.value = '__online_vi__';
     }
@@ -946,10 +989,11 @@
   }
 
   function buildOnlineTtsUrls(text, preferAlt = false) {
-    const clean = String(text || '').replace(/\s+/g, ' ').trim().slice(0, 165);
+    const clean = String(text || '').replace(/\s+/g, ' ').trim().slice(0, 160);
     const q = encodeURIComponent(clean);
-    const primary = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=vi&q=${q}`;
-    const alt = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=vi&q=${q}`;
+    // Primary uses googleapis.com (cookie-free domain, avoids Google personal cookie / CAPTCHA blocks on signed-in Chrome)
+    const primary = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=vi&q=${q}`;
+    const alt = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=vi&q=${q}`;
     return preferAlt ? [alt, primary] : [primary, alt];
   }
 
@@ -1076,6 +1120,15 @@
         audio.dataset.audioState = 'playing';
         updatePlayerUI();
         updateMediaSession(true);
+        const dur = isFinite(audio.duration) ? formatDuration(audio.duration) : '...';
+        setAudioDiag(`🔊 Đang phát MP3 Tiếng Việt (Đoạn ${state.currentIndex + 1}/${state.playlist.length} • Độ dài ${dur} • Âm lượng 100%)`);
+      };
+
+      audio.ontimeupdate = () => {
+        if (token !== state.ttsSessionToken || !state.isPlaying) return;
+        if (isFinite(audio.duration) && audio.duration > 0) {
+          setAudioDiag(`🔊 Đang phát MP3 Tiếng Việt (${formatDuration(audio.currentTime)} / ${formatDuration(audio.duration)} • Âm lượng 100%)`);
+        }
       };
 
       audio.onended = () => {
@@ -1085,13 +1138,16 @@
 
       audio.onerror = () => {
         if (token !== state.ttsSessionToken || !state.isPlaying) return;
+        const code = audio.error ? audio.error.code : 'unknown';
+        setAudioDiag(`⚠️ Kênh MP3 ${urlIdx} gặp sự cố (mã ${code}), đang tự chuyển kênh dự phòng...`, true);
         tryNextUrl();
       };
 
       const p = audio.play();
       if (p && typeof p.catch === 'function') {
-        p.catch(() => {
+        p.catch((err) => {
           if (token !== state.ttsSessionToken || !state.isPlaying) return;
+          setAudioDiag(`⚠️ Trình duyệt chặn tự phát (${err && err.name ? err.name : 'Autoplay'}), đang thử kênh dự phòng...`, true);
           tryNextUrl();
         });
       }
@@ -1134,30 +1190,51 @@
 
   function testSpeakerOutput() {
     stopAudio();
+    const chimeOk = playGentleTestChime();
     const audio = getTtsAudioEl();
     const sample = 'Xin chào! Giọng đọc sách tinh hoa của Bác sĩ Xuân Hạnh đã sẵn sàng phục vụ.';
     const urls = buildOnlineTtsUrls(sample, false);
-    audio.pause();
-    audio.src = urls[0];
-    audio.volume = 1.0;
-    audio.muted = false;
-    audio.playbackRate = state.rate;
-    audio.onplaying = () => showToast('🔊 Loa đang phát tiếng Việt rõ nét! Bạn bấm ▶ Nghe để bắt đầu nghe sách.');
-    audio.onerror = () => {
-      if ('speechSynthesis' in window) {
-        const u = new SpeechSynthesisUtterance(sample);
-        u.lang = 'vi-VN';
-        window.speechSynthesis.cancel();
-        window.speechSynthesis.speak(u);
-        showToast('🗣️ Đang thử phát bằng giọng có sẵn trên thiết bị.');
-      } else {
-        showToast('⚠️ Không phát được âm thanh. Hãy kiểm tra âm lượng loa máy tính/điện thoại.');
+    let idx = 0;
+
+    setAudioDiag('⏳ Đang phát chuông nhẹ & kiểm tra giọng đọc Tiếng Việt...');
+
+    const tryTest = () => {
+      if (idx >= urls.length) {
+        if ('speechSynthesis' in window) {
+          const u = new SpeechSynthesisUtterance(sample);
+          u.lang = 'vi-VN';
+          if (state.voices[0]) u.voice = state.voices[0];
+          window.speechSynthesis.cancel();
+          window.speechSynthesis.speak(u);
+          setAudioDiag('🗣️ Đang thử phát bằng giọng có sẵn trên thiết bị. Nếu không nghe tiếng, hãy kiểm tra loa máy tính/điện thoại.', true);
+        } else {
+          setAudioDiag('⚠️ Không phát được âm thanh. Hãy kiểm tra âm lượng loa hoặc tắt chế độ im lặng của máy.', true);
+        }
+        return;
       }
+      audio.onplaying = () => {
+        audio.dataset.audioState = 'playing';
+        const msg = chimeOk
+          ? '🔊 Loa & Giọng Tiếng Việt đang phát tốt (100%)! Nếu vẫn im lặng, hãy kiểm tra âm lượng loa Windows hoặc biểu tượng loa trên tab trình duyệt.'
+          : '🔊 Giọng Tiếng Việt MP3 đang phát! Bấm ▶ Nghe để nghe sách ngay.';
+        setAudioDiag(msg);
+        showToast('🔊 Đang phát thử chuông & giọng Tiếng Việt!');
+      };
+      audio.onended = () => {
+        audio.dataset.audioState = 'stopped';
+        setAudioDiag('✅ Đã phát xong câu thử loa! Bấm ▶ Nghe để bắt đầu nghe sách.');
+      };
+      audio.onerror = () => tryTest();
+      audio.pause();
+      audio.src = urls[idx++];
+      audio.volume = 1.0;
+      audio.muted = false;
+      audio.playbackRate = state.rate;
+      const p = audio.play();
+      if (p && typeof p.catch === 'function') p.catch(() => tryTest());
     };
-    const p = audio.play();
-    if (p && typeof p.catch === 'function') {
-      p.catch(() => audio.onerror());
-    }
+
+    tryTest();
   }
 
   function playFromIndex(index) {
@@ -1219,6 +1296,7 @@
     }
     state.currentIndex = 0;
     document.querySelectorAll('.karaoke-item.is-speaking').forEach((el) => el.classList.remove('is-speaking'));
+    setAudioDiag('');
     updatePlayerUI();
     updateMediaSession(false);
   }
@@ -2533,7 +2611,15 @@
   async function registerServiceWorker() {
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
       try {
-        await navigator.serviceWorker.register('./sw.js');
+        const reg = await navigator.serviceWorker.register('./sw.js');
+        reg.update().catch(() => {});
+        // Automatically reload once when a new Service Worker activates so users never get stuck on old cached audio code
+        let refreshing = false;
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+          if (refreshing) return;
+          refreshing = true;
+          window.location.reload();
+        });
       } catch {
         // Silent fail if blocked
       }
